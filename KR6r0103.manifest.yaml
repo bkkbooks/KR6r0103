@@ -1,0 +1,8243 @@
+canonical_identifier: bkk:krp/KR6r0103/v1
+canonical_location: https://kanripo.org/bkk/KR6r0103/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛祖綱目
+  identifiers:
+    alt_id:
+    - X85n1594
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
+    old_id: X85n1594
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6r0103_000.yaml, hash: 'sha256:e9d9d48fdfb6a5d4119f7e6ec0868bca553ee1dd62d09f44fab5dfdf155463bd'}
+  - {seq: 1, filename: KR6r0103_001.yaml, hash: 'sha256:1d9900a5c1ae61b3132f2a39a249157afa538e72be0504b23ce60a86207caf79'}
+  - {seq: 2, filename: KR6r0103_002.yaml, hash: 'sha256:b0678cf833bc83d1d86cfb38ef320489967913e471349d70a6cecc1219bf032e'}
+  - {seq: 3, filename: KR6r0103_003.yaml, hash: 'sha256:cb670263b2c6b29912bd00f8785b37ca442d07df4ed99fcff8e263742cf787c3'}
+  - {seq: 4, filename: KR6r0103_004.yaml, hash: 'sha256:a133114e2834707e3365e256a7cc45e504618a473a8b3db26d34b1fbe1fc399e'}
+  - {seq: 5, filename: KR6r0103_005.yaml, hash: 'sha256:48644bba75f5d4bcb0ec99c8cbbd4ed2706a8e1f020ff2c57bdc95a2c30f8588'}
+  - {seq: 6, filename: KR6r0103_006.yaml, hash: 'sha256:1cb4a8d0ba1112e02a513b6e4edd23d88ffebebeae99e7f1068ec79d5dfb782d'}
+  - {seq: 7, filename: KR6r0103_007.yaml, hash: 'sha256:1a0d23defbba927a80d775a753647be922d14fc7c716b71a1baaca890348e042'}
+  - {seq: 8, filename: KR6r0103_008.yaml, hash: 'sha256:66e021af37fe043c260f93a7e3680956e64c11c7a9555b60c25bb1651b62ab3e'}
+  - {seq: 9, filename: KR6r0103_009.yaml, hash: 'sha256:02889d955f47968ed5c030b390010647b5c9a249954c7660d4e265333e4d54d6'}
+  - {seq: 10, filename: KR6r0103_010.yaml, hash: 'sha256:e3812897e9d0df83df61cfa49601efa401ee3dff97dd21aa01f578a1dc8f703a'}
+  - {seq: 11, filename: KR6r0103_011.yaml, hash: 'sha256:117f4fbc05539a333cb13d1450e8ffa9c1a7038b37a825e46203aa0b9d30bba5'}
+  - {seq: 12, filename: KR6r0103_012.yaml, hash: 'sha256:4c97172005e9e548b9946774b884f2455ea253a9e3ca2bf5d65e66f79e6090f6'}
+  - {seq: 13, filename: KR6r0103_013.yaml, hash: 'sha256:03a09531ace8452ec759036d6e93f3e7a56ceb0ba45f005b0ac199d0261f95e6'}
+  - {seq: 14, filename: KR6r0103_014.yaml, hash: 'sha256:2e95242f1c3de87357616ad797e0eed952c8d7c1844604b436cf517d5104cfa9'}
+  - {seq: 15, filename: KR6r0103_015.yaml, hash: 'sha256:585a0367406c557a5d74a24c59eae62d7a9b1571556b1a46280d4aab126c00cf'}
+  - {seq: 16, filename: KR6r0103_016.yaml, hash: 'sha256:4b30d4beb9679cee5566ff7cb1ee6c98b83a8b9fb4fc0139cfc1718c9ad2fbb1'}
+  - {seq: 17, filename: KR6r0103_017.yaml, hash: 'sha256:b8abef5eaf0124007dbd1e475a137b2c31296121db7701c204e15cb1a3b3effe'}
+  - {seq: 18, filename: KR6r0103_018.yaml, hash: 'sha256:91069ad7ee6bdbf0a5a995a8061876102e6fe76d4081830932e3efb4fec6bc38'}
+  - {seq: 19, filename: KR6r0103_019.yaml, hash: 'sha256:5034f340cada9ce3d5226f60a405114836e72aff6fbf53b6ae4443876ba507f0'}
+  - {seq: 20, filename: KR6r0103_020.yaml, hash: 'sha256:e1159e6f2d2366d6d4e8cbba15595fa74d5b43d068d2623d417bd97a68242b6d'}
+  - {seq: 21, filename: KR6r0103_021.yaml, hash: 'sha256:a048e4b97ab538e671b2bc477bbf4dcd49bad5b17dad82f133fa6f54ff509982'}
+  - {seq: 22, filename: KR6r0103_022.yaml, hash: 'sha256:50ebb077f5a370d6026a82a6a860e2ce5857a8b3a7a9026505cb42d4e68706d0'}
+  - {seq: 23, filename: KR6r0103_023.yaml, hash: 'sha256:2da4c2277e3a0f08894df07f59d44159087f1a01549a6a97f9ecacad96c96ee2'}
+  - {seq: 24, filename: KR6r0103_024.yaml, hash: 'sha256:a6506e26cd42cb5c5646689312dd0e9d21a6c1df74b51fbcddc4bb5ee69341fe'}
+  - {seq: 25, filename: KR6r0103_025.yaml, hash: 'sha256:afd9dafeac1429ac3a374e3942f7409a6301e66d2ead3d363834b1d6c4720a28'}
+  - {seq: 26, filename: KR6r0103_026.yaml, hash: 'sha256:4a4f9f4c018f7940d21b1d171266137bacc511e090b00593006af88be11a9445'}
+  - {seq: 27, filename: KR6r0103_027.yaml, hash: 'sha256:01edf43139b06a076670386c32d5e2d3e3d4662fecb76d46e64c98e363367e40'}
+  - {seq: 28, filename: KR6r0103_028.yaml, hash: 'sha256:f87002f945700afbda813cad861a6f6a7059defdfc9ef80894bdb8deaa4c4391'}
+  - {seq: 29, filename: KR6r0103_029.yaml, hash: 'sha256:c7691cc86e50dea4e53ef5e24f38012672289549e5e47f53cc6b68ace361bd0a'}
+  - {seq: 30, filename: KR6r0103_030.yaml, hash: 'sha256:9e398a4a3dba0c7850a769927c0b40e21cabf35a48ee5df27177f4bbf80f6da3'}
+  - {seq: 31, filename: KR6r0103_031.yaml, hash: 'sha256:07c8d7bf74aec8bda066e454601848d8455651ca6a1c00d5ba5287228efa5bf4'}
+  - {seq: 32, filename: KR6r0103_032.yaml, hash: 'sha256:2e80d4008c82e82f3586568d99f5b7d72f6763bd010c9d753c0465e42c6de1d2'}
+  - {seq: 33, filename: KR6r0103_033.yaml, hash: 'sha256:7b85241583bf98fbfb01f361d422a915de738c25968936baa970b85e008b5be5'}
+  - {seq: 34, filename: KR6r0103_034.yaml, hash: 'sha256:c47e0023ca1512d9b9b46a8925ea01f8c787cdf0501901f443131149a45b61bd'}
+  - {seq: 35, filename: KR6r0103_035.yaml, hash: 'sha256:141743e3a243ceb78856d75173148e491a6b7ff3188ceb101b547686d8991d5a'}
+  - {seq: 36, filename: KR6r0103_036.yaml, hash: 'sha256:c3ad59f6256812c329e701d77238639c72589e4ca3e803222f5f88b65cc24bd3'}
+  - {seq: 38, filename: KR6r0103_038.yaml, hash: 'sha256:022b7c8417fd054011b943fabf769c4980cfdcbc1d1b2040531e6e5b00bb2b94'}
+  - {seq: 39, filename: KR6r0103_039.yaml, hash: 'sha256:e573a9d7a526a3b2fbb661b43818c97d43be1b2e5a7733b80803b79d591d8800'}
+  - {seq: 38, filename: KR6r0103_038.yaml, hash: 'sha256:022b7c8417fd054011b943fabf769c4980cfdcbc1d1b2040531e6e5b00bb2b94'}
+  - {seq: 39, filename: KR6r0103_039.yaml, hash: 'sha256:e573a9d7a526a3b2fbb661b43818c97d43be1b2e5a7733b80803b79d591d8800'}
+  - {seq: 40, filename: KR6r0103_040.yaml, hash: 'sha256:8c0882760b47787391c9c2e311b6bbbcca8abb9bfcb484d1f65d8d56d3c5eaa2'}
+  - {seq: 41, filename: KR6r0103_041.yaml, hash: 'sha256:cd2d4bdd8f7a4aaf94ca1d2d53b2cc3d3f1a42cca0e54ff99516b18b1c197d9e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6r0103_000.markers.yaml, hash: 'sha256:d3f39424e147b59bea258b2fec31fae3d1cb6a1570a6529f75f9974b73c201e9'}
+  - {seq: 1, role: markers, filename: assets/KR6r0103_001.markers.yaml, hash: 'sha256:9a5684d9180420873aead63f10bce4e44abc7f04d6198c86b8093af7dbb7fcf1'}
+  - {seq: 2, role: markers, filename: assets/KR6r0103_002.markers.yaml, hash: 'sha256:900d4ce17e813b36485c1c63f1f86dc6c2949d248dc7314c3c163c2ed6488cba'}
+  - {seq: 3, role: markers, filename: assets/KR6r0103_003.markers.yaml, hash: 'sha256:dafbf18ecd72cb9746a8eaafe5b527121ef6f6ec163df818723299dc50359d86'}
+  - {seq: 4, role: markers, filename: assets/KR6r0103_004.markers.yaml, hash: 'sha256:8fad08c0d42129205d83e03b44d366f29e8aaa60aeed1d5291fb5acd8ab3623d'}
+  - {seq: 5, role: markers, filename: assets/KR6r0103_005.markers.yaml, hash: 'sha256:98b257d4e94993f7e6ead6174fc098f58416a6e77eb6fca1e32e9e54bcfb347c'}
+  - {seq: 6, role: markers, filename: assets/KR6r0103_006.markers.yaml, hash: 'sha256:02216c8850d06911687aafdf419b49ac35ac99c814d2604a7bf9833e31229894'}
+  - {seq: 7, role: markers, filename: assets/KR6r0103_007.markers.yaml, hash: 'sha256:d9d073b1fee112df01042da0df906a66aea29eabfca79bd5ffd7f75b59a83fef'}
+  - {seq: 8, role: markers, filename: assets/KR6r0103_008.markers.yaml, hash: 'sha256:bee66f10735d18f985ebe8dd261d470c6696fcbf637fde509134bd96046a9893'}
+  - {seq: 9, role: markers, filename: assets/KR6r0103_009.markers.yaml, hash: 'sha256:eb00429ae17ac6fa45b152872f7ce777fd69b99127b5a3e2d33530c0fb337786'}
+  - {seq: 10, role: markers, filename: assets/KR6r0103_010.markers.yaml, hash: 'sha256:a9f44d39fdc6e2a838be3e59a48bd97c0a0ad366b54d4c24afad63c6135a6f33'}
+  - {seq: 11, role: markers, filename: assets/KR6r0103_011.markers.yaml, hash: 'sha256:9a3cb9e6430b6072fcff45e710b9158e19ba79127ef87ad7fee93719df3c74d7'}
+  - {seq: 12, role: markers, filename: assets/KR6r0103_012.markers.yaml, hash: 'sha256:168e3a44e1a4b70d7877fdd022d2005559306c6f2b2070e198d5abe0db1475fd'}
+  - {seq: 13, role: markers, filename: assets/KR6r0103_013.markers.yaml, hash: 'sha256:b75eeef61f4297867bbafbe5d098278bd0d007ddd3110576238caa71f8a09c45'}
+  - {seq: 14, role: markers, filename: assets/KR6r0103_014.markers.yaml, hash: 'sha256:77ff7b27be70c9e5f99f6d7056adb81d80ce5f98c0437c8c165ce2e7cc885efd'}
+  - {seq: 15, role: markers, filename: assets/KR6r0103_015.markers.yaml, hash: 'sha256:35b284b4f5da9734ede2f21684e7c7b3c969191ba0e5638033417d6e4c1b845f'}
+  - {seq: 16, role: markers, filename: assets/KR6r0103_016.markers.yaml, hash: 'sha256:aa5f951a743d4f36578d5e5b07cfbef4b912ec28db462e3c2695363302a1e1fe'}
+  - {seq: 17, role: markers, filename: assets/KR6r0103_017.markers.yaml, hash: 'sha256:3a41d9861ca186d0c92ae2bf926dcaa79ebeebd81fc5e96dc196427db801703e'}
+  - {seq: 18, role: markers, filename: assets/KR6r0103_018.markers.yaml, hash: 'sha256:2a8cafc10ac9efae16fcc7f8493a8cc7370b4e1c8aebebc6a6376a7a66d16852'}
+  - {seq: 19, role: markers, filename: assets/KR6r0103_019.markers.yaml, hash: 'sha256:049990bf78d2c275030eb07d7bbe19cd9ba9f11183328e05904acf465e369020'}
+  - {seq: 20, role: markers, filename: assets/KR6r0103_020.markers.yaml, hash: 'sha256:4a6c2fca17a81b4568db5ec1bf7e1a85e6854cbc5c68647f8d0cd88a987e2176'}
+  - {seq: 21, role: markers, filename: assets/KR6r0103_021.markers.yaml, hash: 'sha256:ecb6e8f68234fdd594ba1507d091f6b02c34f7085c0c43c03a9c5d2e9a163f3c'}
+  - {seq: 22, role: markers, filename: assets/KR6r0103_022.markers.yaml, hash: 'sha256:b32972a6c757afe1f1df2834599658e353b0382653fd10e1c70042a3e9db0385'}
+  - {seq: 23, role: markers, filename: assets/KR6r0103_023.markers.yaml, hash: 'sha256:453e95c776fee3c3a09ac0036adc9d84f83fcdddc4118ea2ff2fe85038bf8af4'}
+  - {seq: 24, role: markers, filename: assets/KR6r0103_024.markers.yaml, hash: 'sha256:9ae180f0cdc18072236e509f8ada6be6e15c983602c29e9b07e0f21c31f12cfa'}
+  - {seq: 25, role: markers, filename: assets/KR6r0103_025.markers.yaml, hash: 'sha256:462a62a99c1930af265c7739ef75e59369c733701a8ed2d648ec72d508743e12'}
+  - {seq: 26, role: markers, filename: assets/KR6r0103_026.markers.yaml, hash: 'sha256:684c961108f82022d65040a908fbed32acc0011f6472e802152db2f78df0b46d'}
+  - {seq: 27, role: markers, filename: assets/KR6r0103_027.markers.yaml, hash: 'sha256:40b32fbaf927327c530fb0bc36c6df69b4b9b01ddea624bbaae67b8d2d7ec4f8'}
+  - {seq: 28, role: markers, filename: assets/KR6r0103_028.markers.yaml, hash: 'sha256:65779fc568eb43963bc1fa294ba1068739b28b9e69cd9ff0fc4ad1bb9a1eaed0'}
+  - {seq: 29, role: markers, filename: assets/KR6r0103_029.markers.yaml, hash: 'sha256:fc2dd3c0f26692bffe5c4f83e0383f8c6e282279c2c4ac3d52584461b2002a88'}
+  - {seq: 30, role: markers, filename: assets/KR6r0103_030.markers.yaml, hash: 'sha256:a96a04b8b38f927a2557c7dc1c0f8efb4098abd9f8214a76cf6c51e19c03eb55'}
+  - {seq: 31, role: markers, filename: assets/KR6r0103_031.markers.yaml, hash: 'sha256:cc81270fb4f4336e74b67bd72625ac5554b2eb110135f60c335a2c7e31b25c61'}
+  - {seq: 32, role: markers, filename: assets/KR6r0103_032.markers.yaml, hash: 'sha256:97eaf0e45d5e2de2d1ad25c62b48608b1a15cdc295386099047f107d5106719c'}
+  - {seq: 33, role: markers, filename: assets/KR6r0103_033.markers.yaml, hash: 'sha256:dde8dec916f01502a5fbb177e1bedb8fc56a1709d6a65144e8fa2f715d85d936'}
+  - {seq: 34, role: markers, filename: assets/KR6r0103_034.markers.yaml, hash: 'sha256:66d8e8f3d93e862eb803afb2c2cbbbf91efe764aff589803c74321fddca25a6e'}
+  - {seq: 35, role: markers, filename: assets/KR6r0103_035.markers.yaml, hash: 'sha256:0735f8ba4427a725a57170630fb9df6979956b1562388450222625e071b72b77'}
+  - {seq: 36, role: markers, filename: assets/KR6r0103_036.markers.yaml, hash: 'sha256:2650612b7ef5da72b6f2d8a0cc98c4cfb1e71e5f198c153f926c42590ce437fa'}
+  - {seq: 38, role: markers, filename: assets/KR6r0103_038.markers.yaml, hash: 'sha256:1a07c8246fd4865aa11ccdf2ee46a77727350757d141d6829d40dd81cfd93458'}
+  - {seq: 39, role: markers, filename: assets/KR6r0103_039.markers.yaml, hash: 'sha256:7d05caa2f8fea2569a3d1b4f623ad69959c3dbf12f1c4b4a0df85bfe0c101593'}
+  - {seq: 40, role: markers, filename: assets/KR6r0103_040.markers.yaml, hash: 'sha256:1e5f9722c4bbaa6e0d44bda5d787c0728a050c5d3b39cb042546464afba4e978'}
+  - {seq: 41, role: markers, filename: assets/KR6r0103_041.markers.yaml, hash: 'sha256:b18e182ecb173a43104999c2f1e483df2e5d7fa8baf42a7be4657ba296b200f0'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: No. 1594-A 佛祖綱目序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-2
+    span:
+    - front
+    - 634
+    - 634
+  label: No. 1594-B 佛祖綱目序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-3
+    span:
+    - front
+    - 1149
+    - 1149
+  label: No. 1594-C 附刻原疏
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-4
+    span:
+    - front
+    - 1947
+    - 1947
+  label: 佛祖綱目凡例
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-5
+    span:
+    - front
+    - 3084
+    - 3084
+  label: 佛祖綱目總次
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-6
+    span:
+    - front
+    - 3284
+    - 3284
+  label: No. 1594-D 佛祖綱目緣引
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-7
+    span:
+    - front
+    - 3637
+    - 3637
+  label: No. 1594-E 傳法正宗記序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-8
+    span:
+    - front
+    - 4377
+    - 4377
+  label: No. 1594-F 釋氏護教編後記
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-9
+    span:
+    - front
+    - 6290
+    - 6290
+  label: No. 1594-G 敘七佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-10
+    span:
+    - front
+    - 6392
+    - 6392
+  label: 毗婆尸佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-11
+    span:
+    - front
+    - 6507
+    - 6507
+  label: 尸棄佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-12
+    span:
+    - front
+    - 6612
+    - 6612
+  label: 毗舍浮佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-13
+    span:
+    - front
+    - 6713
+    - 6713
+  label: 拘留孫佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-14
+    span:
+    - front
+    - 6813
+    - 6813
+  label: 拘那含牟尼佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-15
+    span:
+    - front
+    - 6917
+    - 6917
+  label: 迦葉佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6r0103_X_000-mulu-16
+    span:
+    - front
+    - 7016
+    - 7016
+  label: 釋迦牟尼佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0103_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 1030
+  label: 佛祖綱目卷第一天字號
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0103_X_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周康王二年～周昭王三十五年
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6r0103_X_001-mulu-2
+    span:
+    - body
+    - 149
+    - 149
+  label: 釋迦牟尼佛示現受生
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0103_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 4228
+  label: 佛祖綱目卷第二地字號
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0103_X_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周昭王三十六年～周穆王四十四年
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0103_X_002-mulu-2
+    span:
+    - body
+    - 27
+    - 27
+  label: 釋迦牟尼佛示現出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0103_X_002-mulu-3
+    span:
+    - body
+    - 1210
+    - 1210
+  label: 釋迦牟尼佛示現成道
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6r0103_X_002-mulu-4
+    span:
+    - body
+    - 1494
+    - 1494
+  label: 釋迦牟尼佛示現說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 6049
+  label: 佛祖綱目卷第三玄字號
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周穆王四十五年～周孝王十二年
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-2
+    span:
+    - body
+    - 91
+    - 91
+  label: 釋迦牟尼佛傳法大迦葉
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-3
+    span:
+    - body
+    - 281
+    - 281
+  label: 釋迦牟尼佛示現涅槃
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-4
+    span:
+    - body
+    - 1037
+    - 1037
+  label: 阿難尊者結集三藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-5
+    span:
+    - body
+    - 1423
+    - 1423
+  label: 釋迦牟尼佛機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-6
+    span:
+    - body
+    - 4170
+    - 4170
+  label: 諸菩薩羅漢機緣
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6r0103_X_003-mulu-7
+    span:
+    - body
+    - 5509
+    - 5509
+  label: 初祖大迦葉傳法阿難
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0103_X_004-juan-start
+    span:
+    - body
+    - 0
+    - 1032
+  label: 佛祖綱目卷第四黃字號
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0103_X_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周孝王十三年～周共和四年
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6r0103_X_004-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 二祖阿難傳法商那和修
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0103_X_005-juan-start
+    span:
+    - body
+    - 0
+    - 2216
+  label: 佛祖綱目卷第五宇字號
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0103_X_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周共和五年～周幽王四年
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0103_X_005-mulu-2
+    span:
+    - body
+    - 28
+    - 28
+  label: 三祖商那和修傳法優波毱多
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0103_X_005-mulu-3
+    span:
+    - body
+    - 622
+    - 622
+  label: 阿育王造塔緣起
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6r0103_X_005-mulu-4
+    span:
+    - body
+    - 1676
+    - 1676
+  label: 阿育王參禮優波毱多
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0103_X_006-juan-start
+    span:
+    - body
+    - 0
+    - 855
+  label: 佛祖綱目卷第六宙字號
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0103_X_006-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周幽王五年～周桓王二年
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6r0103_X_006-mulu-2
+    span:
+    - body
+    - 28
+    - 28
+  label: 四祖優波毱多傳法提多迦
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0103_X_007-juan-start
+    span:
+    - body
+    - 0
+    - 543
+  label: 佛祖綱目卷第七洪字號
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0103_X_007-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周桓王三年～周惠王十九年
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6r0103_X_007-mulu-2
+    span:
+    - body
+    - 83
+    - 83
+  label: 五祖提多迦傳法彌遮迦
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0103_X_008-juan-start
+    span:
+    - body
+    - 0
+    - 579
+  label: 佛祖綱目卷第八荒字號
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0103_X_008-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周惠王二十年～周定王九年
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0103_X_008-mulu-2
+    span:
+    - body
+    - 41
+    - 41
+  label: 六祖彌遮迦傳法婆須蜜
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6r0103_X_008-mulu-3
+    span:
+    - body
+    - 438
+    - 438
+  label: 震旦國李耳示生
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0103_X_009-juan-start
+    span:
+    - body
+    - 0
+    - 558
+  label: 佛祖綱目卷第九日字號
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0103_X_009-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周定王十年～周景王七年
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0103_X_009-mulu-2
+    span:
+    - body
+    - 34
+    - 34
+  label: 七祖婆須蜜傳法佛陀難提
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6r0103_X_009-mulu-3
+    span:
+    - body
+    - 338
+    - 338
+  label: 震旦國孔丘示生
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0103_X_010-juan-start
+    span:
+    - body
+    - 0
+    - 1483
+  label: 佛祖綱目卷第十月字號
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0103_X_010-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周景王八年～周敬王四十一年
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0103_X_010-mulu-2
+    span:
+    - body
+    - 24
+    - 24
+  label: 八祖佛陀難提傳法伏䭾蜜多
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0103_X_010-mulu-3
+    span:
+    - body
+    - 434
+    - 434
+  label: 震旦國李耳西入流沙
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0103_X_010-mulu-4
+    span:
+    - body
+    - 583
+    - 583
+  label: 九祖伏䭾蜜多傳法脇尊者
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6r0103_X_010-mulu-5
+    span:
+    - body
+    - 792
+    - 792
+  label: 震旦國孔丘示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0103_X_011-juan-start
+    span:
+    - body
+    - 0
+    - 737
+  label: 佛祖綱目卷第十一盈字號
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0103_X_011-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周敬王四十三年～周威烈王八年
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6r0103_X_011-mulu-2
+    span:
+    - body
+    - 45
+    - 45
+  label: 十祖脇尊者傳法富那夜奢
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0103_X_012-juan-start
+    span:
+    - body
+    - 0
+    - 540
+  label: 佛祖綱目卷第十二昃字號
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0103_X_012-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周威烈王九年～周顯王十一年
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6r0103_X_012-mulu-2
+    span:
+    - body
+    - 36
+    - 36
+  label: 十一祖富那夜奢傳法馬鳴
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0103_X_013-juan-start
+    span:
+    - body
+    - 0
+    - 580
+  label: 佛祖綱目卷第十三辰字號
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0103_X_013-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周顯王十二年～周赧王十七年
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6r0103_X_013-mulu-2
+    span:
+    - body
+    - 31
+    - 31
+  label: 十二祖馬鳴傳法迦毗摩羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0103_X_014-juan-start
+    span:
+    - body
+    - 0
+    - 1077
+  label: 佛祖綱目卷第十四宿字號
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0103_X_014-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 周赧王十八年～秦始皇九年
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6r0103_X_014-mulu-2
+    span:
+    - body
+    - 62
+    - 62
+  label: 十三祖迦毗摩羅傳法龍樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0103_X_015-juan-start
+    span:
+    - body
+    - 0
+    - 718
+  label: 佛祖綱目卷第十五列字號
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0103_X_015-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 秦始皇十年～漢文帝二年
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6r0103_X_015-mulu-2
+    span:
+    - body
+    - 128
+    - 128
+  label: 十四祖龍樹傳法迦那提婆
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0103_X_016-juan-start
+    span:
+    - body
+    - 0
+    - 1008
+  label: 佛祖綱目卷第十六張字號
+  type: juan
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0103_X_016-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢文帝三年～漢武帝元狩五年
+  type: mulu
+  level: 1
+- ref:
+    seq: 16
+    marker_id: KR6r0103_X_016-mulu-2
+    span:
+    - body
+    - 55
+    - 55
+  label: 十五祖迦那提婆傳法羅睺羅多
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0103_X_017-juan-start
+    span:
+    - body
+    - 0
+    - 1434
+  label: 佛祖綱目卷第十七寒字號
+  type: juan
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0103_X_017-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢武帝元狩六年～漢宣帝神爵四年
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0103_X_017-mulu-2
+    span:
+    - body
+    - 108
+    - 108
+  label: 十六祖羅睺羅多傳法僧伽難提
+  type: mulu
+  level: 1
+- ref:
+    seq: 17
+    marker_id: KR6r0103_X_017-mulu-3
+    span:
+    - body
+    - 862
+    - 862
+  label: 十七祖僧伽難提傳法伽耶舍多
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0103_X_018-juan-start
+    span:
+    - body
+    - 0
+    - 531
+  label: 佛祖綱目卷第十八來字號
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0103_X_018-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢宣帝五鳳元年～漢平帝元始三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6r0103_X_018-mulu-2
+    span:
+    - body
+    - 201
+    - 201
+  label: 十八祖伽耶舍多傳法鳩摩羅多
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0103_X_019-juan-start
+    span:
+    - body
+    - 0
+    - 1079
+  label: 佛祖綱目卷第十九暑字號
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0103_X_019-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢平帝元始四年～東漢明帝永平六年
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6r0103_X_019-mulu-2
+    span:
+    - body
+    - 87
+    - 87
+  label: 十九祖鳩摩羅多傳法闍夜多
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0103_X_020-juan-start
+    span:
+    - body
+    - 0
+    - 1855
+  label: 佛祖綱目卷第二十往字號
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0103_X_020-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢明帝永平七年～漢安帝延光二年
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0103_X_020-mulu-2
+    span:
+    - body
+    - 100
+    - 100
+  label: 天竺沙門攝摩騰竺法蘭至洛陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0103_X_020-mulu-3
+    span:
+    - body
+    - 707
+    - 707
+  label: 二十祖闍夜多傳法婆修盤頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6r0103_X_020-mulu-4
+    span:
+    - body
+    - 1261
+    - 1261
+  label: 二十一祖婆修盤頭傳法摩拏羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0103_X_021-juan-start
+    span:
+    - body
+    - 0
+    - 1068
+  label: 佛祖綱目卷第二十一秋字號
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0103_X_021-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢安帝延光三年～漢靈帝光和六年
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6r0103_X_021-mulu-2
+    span:
+    - body
+    - 317
+    - 317
+  label: 二十二祖摩拏羅傳法鶴勒那
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0103_X_022-juan-start
+    span:
+    - body
+    - 0
+    - 1385
+  label: 佛祖綱目卷第二十二收字號
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0103_X_022-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢靈帝中平元年～漢後主延熈六年。魏正始四年。吳赤烏六年
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0103_X_022-mulu-2
+    span:
+    - body
+    - 306
+    - 306
+  label: 二十三祖鶴勒那傳法師子比丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6r0103_X_022-mulu-3
+    span:
+    - body
+    - 955
+    - 955
+  label: 三藏康僧會行化至吳
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0103_X_023-juan-start
+    span:
+    - body
+    - 0
+    - 1507
+  label: 佛祖綱目卷第二十三冬字號
+  type: juan
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0103_X_023-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 漢後主延熈七年。魏正始五年。吳赤烏七年～晉惠帝大安二年
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0103_X_023-mulu-2
+    span:
+    - body
+    - 216
+    - 216
+  label: 二十四祖師子比丘傳法婆舍斯多
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0103_X_023-mulu-3
+    span:
+    - body
+    - 920
+    - 920
+  label: 二十四祖師子尊者示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6r0103_X_023-mulu-4
+    span:
+    - body
+    - 1164
+    - 1164
+  label: 三藏僧會諫毀佛寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0103_X_024-juan-start
+    span:
+    - body
+    - 0
+    - 1834
+  label: 佛祖綱目卷第二十四藏字號
+  type: juan
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0103_X_024-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 晉惠帝永興元年～晉哀帝興寧元年
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0103_X_024-mulu-2
+    span:
+    - body
+    - 111
+    - 111
+  label: 天竺佛圖澄至洛陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0103_X_024-mulu-3
+    span:
+    - body
+    - 439
+    - 439
+  label: 二十五祖婆舍斯多傳法不如蜜多
+  type: mulu
+  level: 1
+- ref:
+    seq: 24
+    marker_id: KR6r0103_X_024-mulu-4
+    span:
+    - body
+    - 1413
+    - 1413
+  label: 佛圖澄尊者入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-juan-start
+    span:
+    - body
+    - 0
+    - 5605
+  label: 佛祖綱目卷第二十五閏字號
+  type: juan
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 晉哀帝興寧二年～宋文帝景平元年
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-2
+    span:
+    - body
+    - 116
+    - 116
+  label: 支遁法師隱居剡山
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-3
+    span:
+    - body
+    - 341
+    - 341
+  label: 道安法師至長安
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-4
+    span:
+    - body
+    - 500
+    - 500
+  label: 慧遠法師住廬山
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-5
+    span:
+    - body
+    - 846
+    - 846
+  label: 二十六祖不如蜜多傳法般若多羅
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-6
+    span:
+    - body
+    - 1459
+    - 1459
+  label: 道安法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-7
+    span:
+    - body
+    - 1661
+    - 1661
+  label: 慧遠法師結蓮社
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-8
+    span:
+    - body
+    - 2265
+    - 2265
+  label: 鳩摩羅什法師至長安
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-9
+    span:
+    - body
+    - 2714
+    - 2714
+  label: 慧遠法師著法性等論
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-10
+    span:
+    - body
+    - 2980
+    - 2980
+  label: 天竺佛䭾䟦陀至關中
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-11
+    span:
+    - body
+    - 3307
+    - 3307
+  label: 天竺佛陀耶舍至關中
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-12
+    span:
+    - body
+    - 3557
+    - 3557
+  label: 陶潛居士謁慧遠大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-13
+    span:
+    - body
+    - 3700
+    - 3700
+  label: 遺民居士劉程之示生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-14
+    span:
+    - body
+    - 4639
+    - 4639
+  label: 慧持法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-15
+    span:
+    - body
+    - 4746
+    - 4746
+  label: 鳩摩羅什法師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-16
+    span:
+    - body
+    - 5075
+    - 5075
+  label: 慧永法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 25
+    marker_id: KR6r0103_X_025-mulu-17
+    span:
+    - body
+    - 5202
+    - 5202
+  label: 慧遠法師示生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-juan-start
+    span:
+    - body
+    - 0
+    - 4554
+  label: 佛祖綱目卷第二十六餘字號
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋文帝元嘉元年～齊武帝永明元年
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-2
+    span:
+    - body
+    - 80
+    - 80
+  label: 曇順法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-3
+    span:
+    - body
+    - 130
+    - 130
+  label: 杯渡尊者入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-4
+    span:
+    - body
+    - 1566
+    - 1566
+  label: 天竺求那䟦摩至金陵
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-5
+    span:
+    - body
+    - 1917
+    - 1917
+  label: 道生法師至金陵
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-6
+    span:
+    - body
+    - 2185
+    - 2185
+  label: 道生法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-7
+    span:
+    - body
+    - 2253
+    - 2253
+  label: 道昺法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-8
+    span:
+    - body
+    - 2312
+    - 2312
+  label: 僧叡法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-9
+    span:
+    - body
+    - 2394
+    - 2394
+  label: 玄高法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-10
+    span:
+    - body
+    - 2741
+    - 2741
+  label: 二十七祖般若多羅傳法菩提達磨
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6r0103_X_026-mulu-11
+    span:
+    - body
+    - 3324
+    - 3324
+  label: 二十八祖菩提達磨說法南印度
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-juan-start
+    span:
+    - body
+    - 0
+    - 5535
+  label: 佛祖綱目卷第二十七成字號
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 齊武帝永明二年～梁武帝大同九年
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-2
+    span:
+    - body
+    - 74
+    - 74
+  label: 寶誌大士說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-3
+    span:
+    - body
+    - 610
+    - 610
+  label: 寶誌大士示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-4
+    span:
+    - body
+    - 1597
+    - 1597
+  label: 慧約法師說戒王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-5
+    span:
+    - body
+    - 1733
+    - 1733
+  label: 傅大士隱居雙林
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-6
+    span:
+    - body
+    - 1957
+    - 1957
+  label: 二十八祖菩提達磨至震旦國
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-7
+    span:
+    - body
+    - 3093
+    - 3093
+  label: 菩提達磨至金陵
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-8
+    span:
+    - body
+    - 3236
+    - 3236
+  label: 千歲寶掌和尚參菩提達磨
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-9
+    span:
+    - body
+    - 3402
+    - 3402
+  label: 初祖菩提達磨至少林
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-10
+    span:
+    - body
+    - 3463
+    - 3463
+  label: 初祖菩提達磨傳法慧可
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-11
+    span:
+    - body
+    - 3902
+    - 3902
+  label: 傅大士設大會
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-12
+    span:
+    - body
+    - 4000
+    - 4000
+  label: 初祖菩提達磨示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-13
+    span:
+    - body
+    - 5007
+    - 5007
+  label: 梁武帝問道傅大士
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-14
+    span:
+    - body
+    - 5093
+    - 5093
+  label: 梁慧約法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-15
+    span:
+    - body
+    - 5199
+    - 5199
+  label: 傅大士說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6r0103_X_027-mulu-16
+    span:
+    - body
+    - 5388
+    - 5388
+  label: 曇鸞法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-juan-start
+    span:
+    - body
+    - 0
+    - 5495
+  label: 佛祖綱目卷第二十八歲字號
+  type: juan
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 梁武帝大同十年～隋文帝仁壽三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-2
+    span:
+    - body
+    - 190
+    - 190
+  label: 傅大士設大法會
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-3
+    span:
+    - body
+    - 953
+    - 953
+  label: 慧聞大師發明心觀
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-4
+    span:
+    - body
+    - 989
+    - 989
+  label: 傅大士供養三寶
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-5
+    span:
+    - body
+    - 1038
+    - 1038
+  label: 慧思參慧聞大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-6
+    span:
+    - body
+    - 1481
+    - 1481
+  label: 智覬參慧思大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-7
+    span:
+    - body
+    - 1746
+    - 1746
+  label: 二祖慧可傳法僧璨
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-8
+    span:
+    - body
+    - 2603
+    - 2603
+  label: 慧思大師住南嶽
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-9
+    span:
+    - body
+    - 3070
+    - 3070
+  label: 善慧傅大士示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-10
+    span:
+    - body
+    - 3443
+    - 3443
+  label: 三祖僧璨隱皖公山
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-11
+    span:
+    - body
+    - 3511
+    - 3511
+  label: 靜藹法師隱太乙山
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-12
+    span:
+    - body
+    - 3735
+    - 3735
+  label: 智覬大師隱天台山
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-13
+    span:
+    - body
+    - 4002
+    - 4002
+  label: 慧思大師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-14
+    span:
+    - body
+    - 4168
+    - 4168
+  label: 開皇元年復興佛教
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-15
+    span:
+    - body
+    - 4492
+    - 4492
+  label: 灌頂參智覬大師
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-16
+    span:
+    - body
+    - 4577
+    - 4577
+  label: 道信參三祖僧璨
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-17
+    span:
+    - body
+    - 4696
+    - 4696
+  label: 二祖慧可示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-18
+    span:
+    - body
+    - 4876
+    - 4876
+  label: 智覬大師說法玉泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-19
+    span:
+    - body
+    - 5141
+    - 5141
+  label: 智顗大師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 28
+    marker_id: KR6r0103_X_028-mulu-20
+    span:
+    - body
+    - 5347
+    - 5347
+  label: 三祖僧璨傳法道信
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-juan-start
+    span:
+    - body
+    - 0
+    - 8285
+  label: 佛祖綱目卷第二十九律字號
+  type: juan
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 隋文帝仁壽四年～唐高宗龍朔三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-2
+    span:
+    - body
+    - 102
+    - 102
+  label: 三祖僧璨隱居羅浮山
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-3
+    span:
+    - body
+    - 799
+    - 799
+  label: 三祖僧璨示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-4
+    span:
+    - body
+    - 940
+    - 940
+  label: 四祖道信開法破頭山
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-5
+    span:
+    - body
+    - 1030
+    - 1030
+  label: 道綽法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-6
+    span:
+    - body
+    - 1458
+    - 1458
+  label: 四祖道信傳法法融
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-7
+    span:
+    - body
+    - 2345
+    - 2345
+  label: 灌頂法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-8
+    span:
+    - body
+    - 2909
+    - 2909
+  label: 六祖惠能示生
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-9
+    span:
+    - body
+    - 3015
+    - 3015
+  label: 法順大師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-10
+    span:
+    - body
+    - 3377
+    - 3377
+  label: 法融禪師傳法智巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-11
+    span:
+    - body
+    - 3646
+    - 3646
+  label: 四祖道信傳法弘忍
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-12
+    span:
+    - body
+    - 3830
+    - 3830
+  label: 玄奘法師譯經
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-13
+    span:
+    - body
+    - 4388
+    - 4388
+  label: 善導大師演說淨土法門
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-14
+    span:
+    - body
+    - 4688
+    - 4688
+  label: 道宣律師還終南山
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-15
+    span:
+    - body
+    - 4814
+    - 4814
+  label: 四祖道信示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-16
+    span:
+    - body
+    - 4911
+    - 4911
+  label: 法融禪師講大般若經
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-17
+    span:
+    - body
+    - 6189
+    - 6189
+  label: 慧寬大師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-18
+    span:
+    - body
+    - 6555
+    - 6555
+  label: 窺基法師參譯經論
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-19
+    span:
+    - body
+    - 6778
+    - 6778
+  label: 牛頭山法融禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-20
+    span:
+    - body
+    - 6887
+    - 6887
+  label: 千歲寶掌和尚入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-21
+    span:
+    - body
+    - 7101
+    - 7101
+  label: 五祖弘忍傳法惠能
+  type: mulu
+  level: 1
+- ref:
+    seq: 29
+    marker_id: KR6r0103_X_029-mulu-22
+    span:
+    - body
+    - 8120
+    - 8120
+  label: 善導大師示生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-juan-start
+    span:
+    - body
+    - 0
+    - 11060
+  label: 佛祖綱目卷第三十呂字號
+  type: juan
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唐高宗麟德元年～唐玄宗開元十一年
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-2
+    span:
+    - body
+    - 216
+    - 216
+  label: 慧安禪師隱終南山
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-3
+    span:
+    - body
+    - 490
+    - 490
+  label: 道宣律師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-4
+    span:
+    - body
+    - 616
+    - 616
+  label: 僧伽大士示現泗州
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-5
+    span:
+    - body
+    - 722
+    - 722
+  label: 萬回示現王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-6
+    span:
+    - body
+    - 909
+    - 909
+  label: 台宗智威住軒轅
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-7
+    span:
+    - body
+    - 1010
+    - 1010
+  label: 五祖弘忍示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-8
+    span:
+    - body
+    - 1054
+    - 1054
+  label: 六祖惠能示出世
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-9
+    span:
+    - body
+    - 1879
+    - 1879
+  label: 六祖惠能開法曹溪
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-10
+    span:
+    - body
+    - 1959
+    - 1959
+  label: 智巖禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-11
+    span:
+    - body
+    - 2035
+    - 2035
+  label: 法華智威入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-12
+    span:
+    - body
+    - 2147
+    - 2147
+  label: 慧安禪師傳法元珪
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-13
+    span:
+    - body
+    - 2372
+    - 2372
+  label: 智隍參六祖惠能
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-14
+    span:
+    - body
+    - 3147
+    - 3147
+  label: 慧方禪師歸茅山
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-15
+    span:
+    - body
+    - 3243
+    - 3243
+  label: 懷讓禪師示出家
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-16
+    span:
+    - body
+    - 3399
+    - 3399
+  label: 仁儉禪師說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-17
+    span:
+    - body
+    - 3597
+    - 3597
+  label: 實义難提譯大華嚴經
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-18
+    span:
+    - body
+    - 4037
+    - 4037
+  label: 六祖惠能傳法懷讓
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-19
+    span:
+    - body
+    - 4205
+    - 4205
+  label: 賢首法藏講新華嚴經
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-20
+    span:
+    - body
+    - 4572
+    - 4572
+  label: 牛頭山法持禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-21
+    span:
+    - body
+    - 4645
+    - 4645
+  label: 六祖惠能說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-22
+    span:
+    - body
+    - 4949
+    - 4949
+  label: 神秀禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-23
+    span:
+    - body
+    - 5498
+    - 5498
+  label: 元珪禪師為嵩神說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-24
+    span:
+    - body
+    - 7241
+    - 7241
+  label: 懷讓禪師開法南嶽
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-25
+    span:
+    - body
+    - 7270
+    - 7270
+  label: 六祖惠能示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-26
+    span:
+    - body
+    - 7908
+    - 7908
+  label: 懷讓禪師傳法馬節道一
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-27
+    span:
+    - body
+    - 10526
+    - 10526
+  label: 嵩嶽元珪禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-28
+    span:
+    - body
+    - 10578
+    - 10578
+  label: 慧忠禪師住南陽白崖山
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-29
+    span:
+    - body
+    - 10708
+    - 10708
+  label: 法欽參玄素禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 30
+    marker_id: KR6r0103_X_030-mulu-30
+    span:
+    - body
+    - 10950
+    - 10950
+  label: 馬祖道一闡化江西
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-juan-start
+    span:
+    - body
+    - 0
+    - 11328
+  label: 佛祖綱目卷第三十一調字號
+  type: juan
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唐玄宗開元十二年～唐德宗建中四年
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-2
+    span:
+    - body
+    - 74
+    - 74
+  label: 普寂禪師住唐興寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-3
+    span:
+    - body
+    - 113
+    - 113
+  label: 牛頭山智威禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-4
+    span:
+    - body
+    - 414
+    - 414
+  label: 普寂禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-5
+    span:
+    - body
+    - 546
+    - 546
+  label: 行思禪師傳法希遷
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-6
+    span:
+    - body
+    - 851
+    - 851
+  label: 青原行思禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-7
+    span:
+    - body
+    - 881
+    - 881
+  label: 懷玉法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-8
+    span:
+    - body
+    - 1124
+    - 1124
+  label: 希遷禪師開法石頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-9
+    span:
+    - body
+    - 1389
+    - 1389
+  label: 楊庭光參本淨禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-10
+    span:
+    - body
+    - 1597
+    - 1597
+  label: 本淨禪師說法內道場
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-11
+    span:
+    - body
+    - 1963
+    - 1963
+  label: 南嶽懷讓禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-12
+    span:
+    - body
+    - 2119
+    - 2119
+  label: 神會禪師著顯宗記
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-13
+    span:
+    - body
+    - 2761
+    - 2761
+  label: 鶴林玄素禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-14
+    span:
+    - body
+    - 2869
+    - 2869
+  label: 左溪玄朗法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-15
+    span:
+    - body
+    - 3345
+    - 3345
+  label: 崇慧住天柱山
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-16
+    span:
+    - body
+    - 3491
+    - 3491
+  label: 荷澤神會禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-17
+    span:
+    - body
+    - 3646
+    - 3646
+  label: 慧忠禪師說法千福寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-18
+    span:
+    - body
+    - 3730
+    - 3730
+  label: 希遷禪師著參同契
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-19
+    span:
+    - body
+    - 4109
+    - 4109
+  label: 慧忠國師為代宗說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-20
+    span:
+    - body
+    - 4427
+    - 4427
+  label: 無住禪師為杜鴻漸說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-21
+    span:
+    - body
+    - 4916
+    - 4916
+  label: 馬祖道一開法鍾陵
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-22
+    span:
+    - body
+    - 6546
+    - 6546
+  label: 徑山法欽禪師至京
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-23
+    span:
+    - body
+    - 7553
+    - 7553
+  label: 法欽禪師還徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-24
+    span:
+    - body
+    - 7917
+    - 7917
+  label: 馬祖道一傳法道悟
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-25
+    span:
+    - body
+    - 8034
+    - 8034
+  label: 天然參馬祖道一
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-26
+    span:
+    - body
+    - 8616
+    - 8616
+  label: 法照大師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-27
+    span:
+    - body
+    - 9003
+    - 9003
+  label: 惟儼參希遷禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-28
+    span:
+    - body
+    - 9508
+    - 9508
+  label: 惟儼還石頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-29
+    span:
+    - body
+    - 9912
+    - 9912
+  label: 馬祖道一傳法懷海
+  type: mulu
+  level: 1
+- ref:
+    seq: 31
+    marker_id: KR6r0103_X_031-mulu-30
+    span:
+    - body
+    - 10850
+    - 10850
+  label: 馬祖道一傳法無業
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-juan-start
+    span:
+    - body
+    - 0
+    - 30113
+  label: 佛祖綱目卷第三十二陽字號
+  type: juan
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唐德宗興元元年～唐武宗會昌三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-2
+    span:
+    - body
+    - 80
+    - 80
+  label: 懷海禪師開法百丈
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-3
+    span:
+    - body
+    - 367
+    - 367
+  label: 明瓚禪師說法衡嶽
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-4
+    span:
+    - body
+    - 930
+    - 930
+  label: 湛然法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-5
+    span:
+    - body
+    - 1055
+    - 1055
+  label: 居士龐蘊參希遷禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-6
+    span:
+    - body
+    - 1234
+    - 1234
+  label: 法常禪師住大梅
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-7
+    span:
+    - body
+    - 1458
+    - 1458
+  label: 惟儼禪師住藥山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-8
+    span:
+    - body
+    - 1722
+    - 1722
+  label: 靈默禪師住五洩
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-9
+    span:
+    - body
+    - 1852
+    - 1852
+  label: 馬祖道一傳法龐蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-10
+    span:
+    - body
+    - 2198
+    - 2198
+  label: 曇藏禪師隱居衡嶽
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-11
+    span:
+    - body
+    - 2405
+    - 2405
+  label: 隱士李源訪比丘圓澤
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-12
+    span:
+    - body
+    - 2773
+    - 2773
+  label: 梁肅居士修天台止觀論成
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-13
+    span:
+    - body
+    - 3602
+    - 3602
+  label: 馬祖道一禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-14
+    span:
+    - body
+    - 3732
+    - 3732
+  label: 懷海禪師傳法希運
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-15
+    span:
+    - body
+    - 4318
+    - 4318
+  label: 崇信參天王道悟禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-16
+    span:
+    - body
+    - 4664
+    - 4664
+  label: 智常禪師開法歸宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-17
+    span:
+    - body
+    - 5115
+    - 5115
+  label: 石頭希遷禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-18
+    span:
+    - body
+    - 5467
+    - 5467
+  label: 智藏禪師住西堂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-19
+    span:
+    - body
+    - 5654
+    - 5654
+  label: 徑山法欽禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-20
+    span:
+    - body
+    - 5883
+    - 5883
+  label: 百丈懷海傳法靈祐
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-21
+    span:
+    - body
+    - 6205
+    - 6205
+  label: 無業禪師閱大藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-22
+    span:
+    - body
+    - 6310
+    - 6310
+  label: 普願禪師開法南泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-23
+    span:
+    - body
+    - 6612
+    - 6612
+  label: 普願禪師傳法從諗
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-24
+    span:
+    - body
+    - 7717
+    - 7717
+  label: 寶積禪師說法盤山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-25
+    span:
+    - body
+    - 8040
+    - 8040
+  label: 慧寂參應真禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-26
+    span:
+    - body
+    - 8346
+    - 8346
+  label: 慧寂謁洪恩禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-27
+    span:
+    - body
+    - 8690
+    - 8690
+  label: 無業禪師住汾州西河
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-28
+    span:
+    - body
+    - 9535
+    - 9535
+  label: 盤山寶積禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-29
+    span:
+    - body
+    - 9623
+    - 9623
+  label: 澄觀國師說心要
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-30
+    span:
+    - body
+    - 10163
+    - 10163
+  label: 豐干寒山拾得示現天台
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-31
+    span:
+    - body
+    - 11405
+    - 11405
+  label: 曇晟參惟儼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-32
+    span:
+    - body
+    - 11648
+    - 11648
+  label: 宗智參惟儼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-33
+    span:
+    - body
+    - 12093
+    - 12093
+  label: 高沙彌參惟儼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-34
+    span:
+    - body
+    - 12431
+    - 12431
+  label: 佛光如滿禪師說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-35
+    span:
+    - body
+    - 12759
+    - 12759
+  label: 惟則禪師說法佛窟
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-36
+    span:
+    - body
+    - 13373
+    - 13373
+  label: 天然禪師行化洛京
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-37
+    span:
+    - body
+    - 13461
+    - 13461
+  label: 大義禪師說法麟德殿
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-38
+    span:
+    - body
+    - 13810
+    - 13810
+  label: 天皇寺道悟禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-39
+    span:
+    - body
+    - 13961
+    - 13961
+  label: 懷腪禪師住章敬寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-40
+    span:
+    - body
+    - 14134
+    - 14134
+  label: 靈祐禪師開法溈山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-41
+    span:
+    - body
+    - 14680
+    - 14680
+  label: 靈祐禪師傳法慧寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-42
+    span:
+    - body
+    - 15346
+    - 15346
+  label: 靈祐禪師傳法智閑
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-43
+    span:
+    - body
+    - 16012
+    - 16012
+  label: 惟寬禪師住興善寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-44
+    span:
+    - body
+    - 16937
+    - 16937
+  label: 于頔居士參道通禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-45
+    span:
+    - body
+    - 17077
+    - 17077
+  label: 于頔居士參惟儼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-46
+    span:
+    - body
+    - 17303
+    - 17303
+  label: 惟儼禪師傳法德誠
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-47
+    span:
+    - body
+    - 17404
+    - 17404
+  label: 李翱居士參惟儼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-48
+    span:
+    - body
+    - 17581
+    - 17581
+  label: 龐蘊居士寓襄陽鹿門
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-49
+    span:
+    - body
+    - 18250
+    - 18250
+  label: 慧寂參如會禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-50
+    span:
+    - body
+    - 18495
+    - 18495
+  label: 隱峰禪師到溈山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-51
+    span:
+    - body
+    - 18580
+    - 18580
+  label: 百丈懷海禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-52
+    span:
+    - body
+    - 18928
+    - 18928
+  label: 道林禪師傳法會通
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-53
+    span:
+    - body
+    - 19376
+    - 19376
+  label: 隱峰禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-54
+    span:
+    - body
+    - 19706
+    - 19706
+  label: 觀世音菩薩示現陝西
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-55
+    span:
+    - body
+    - 20090
+    - 20090
+  label: 惟寬禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-56
+    span:
+    - body
+    - 20130
+    - 20130
+  label: 鵝湖山大義禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-57
+    span:
+    - body
+    - 20182
+    - 20182
+  label: 五洩山靈默禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-58
+    span:
+    - body
+    - 20315
+    - 20315
+  label: 天王寺道悟禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-59
+    span:
+    - body
+    - 20457
+    - 20457
+  label: 韓愈參寶通禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-60
+    span:
+    - body
+    - 21179
+    - 21179
+  label: 陽岐山甄叔禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-61
+    span:
+    - body
+    - 21294
+    - 21294
+  label: 天然禪師住丹霞山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-62
+    span:
+    - body
+    - 21420
+    - 21420
+  label: 希運禪師開法黃檗山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-63
+    span:
+    - body
+    - 21763
+    - 21763
+  label: 汾州無業禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-64
+    span:
+    - body
+    - 22049
+    - 22049
+  label: 宣鑒參崇信禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-65
+    span:
+    - body
+    - 22314
+    - 22314
+  label: 白居易居士參道林禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-66
+    span:
+    - body
+    - 22512
+    - 22512
+  label: 希運禪師傳法道明
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-67
+    span:
+    - body
+    - 22659
+    - 22659
+  label: 崇信禪師傳法宣鑒
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-68
+    span:
+    - body
+    - 22827
+    - 22827
+  label: 東寺如會禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-69
+    span:
+    - body
+    - 22937
+    - 22937
+  label: 宣鑒謁靈祐禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-70
+    span:
+    - body
+    - 23083
+    - 23083
+  label: 鳥窠道林禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-71
+    span:
+    - body
+    - 23136
+    - 23136
+  label: 丹霞天然禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-72
+    span:
+    - body
+    - 23248
+    - 23248
+  label: 神贊禪師住古靈
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-73
+    span:
+    - body
+    - 23569
+    - 23569
+  label: 希運禪師傳法義玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-74
+    span:
+    - body
+    - 24097
+    - 24097
+  label: 圭峰宗密禪師至京
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-75
+    span:
+    - body
+    - 24277
+    - 24277
+  label: 善信禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-76
+    span:
+    - body
+    - 24448
+    - 24448
+  label: 良价參普願禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-77
+    span:
+    - body
+    - 24634
+    - 24634
+  label: 良价參龍山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-78
+    span:
+    - body
+    - 24954
+    - 24954
+  label: 藥山惟儼禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-79
+    span:
+    - body
+    - 25123
+    - 25123
+  label: 希運禪師記莂義玄
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-80
+    span:
+    - body
+    - 25481
+    - 25481
+  label: 善會參德誠禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-81
+    span:
+    - body
+    - 26187
+    - 26187
+  label: 慶諸禪師住石霜
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-82
+    span:
+    - body
+    - 26446
+    - 26446
+  label: 曇晟禪師傳法良价
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-83
+    span:
+    - body
+    - 27020
+    - 27020
+  label: 惟政禪師住聖壽寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-84
+    span:
+    - body
+    - 27267
+    - 27267
+  label: 普岸禪師結菴平田
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-85
+    span:
+    - body
+    - 27446
+    - 27446
+  label: 南泉普願禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-86
+    span:
+    - body
+    - 27561
+    - 27561
+  label: 長沙景岑答話
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-87
+    span:
+    - body
+    - 27757
+    - 27757
+  label: 道吾宗智禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-88
+    span:
+    - body
+    - 27904
+    - 27904
+  label: 仲興參慶諸禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-89
+    span:
+    - body
+    - 28311
+    - 28311
+  label: 大達法師端甫入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-90
+    span:
+    - body
+    - 28567
+    - 28567
+  label: 利蹤禪師住子湖
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-91
+    span:
+    - body
+    - 28914
+    - 28914
+  label: 清凉澄觀國師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-92
+    span:
+    - body
+    - 29126
+    - 29126
+  label: 宗密禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-93
+    span:
+    - body
+    - 29190
+    - 29190
+  label: 惟政禪師隱居終南山
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-94
+    span:
+    - body
+    - 29219
+    - 29219
+  label: 楚南禪師隱居林谷
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-95
+    span:
+    - body
+    - 29356
+    - 29356
+  label: 雲巖曇晟禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-96
+    span:
+    - body
+    - 29482
+    - 29482
+  label: 大梅法常禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-97
+    span:
+    - body
+    - 29811
+    - 29811
+  label: 智廣禪師隱居巖谷
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-98
+    span:
+    - body
+    - 29877
+    - 29877
+  label: 平田普岸禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 32
+    marker_id: KR6r0103_X_032-mulu-99
+    span:
+    - body
+    - 30068
+    - 30068
+  label: 惟政禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-juan-start
+    span:
+    - body
+    - 0
+    - 30695
+  label: 佛祖綱目卷第三十三雲字號
+  type: juan
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唐武宗會昌四年～唐昭宗天復三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-2
+    span:
+    - body
+    - 97
+    - 97
+  label: 善道禪師隱居石室
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-3
+    span:
+    - body
+    - 482
+    - 482
+  label: 慧恭參宣鑒禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-4
+    span:
+    - body
+    - 580
+    - 580
+  label: 慧忠禪師隱居龜洋
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-5
+    span:
+    - body
+    - 824
+    - 824
+  label: 宣鑒禪師開法德山
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-6
+    span:
+    - body
+    - 1323
+    - 1323
+  label: 希運禪師說法宛陵
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-7
+    span:
+    - body
+    - 1804
+    - 1804
+  label: 文喜參文殊大士
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-8
+    span:
+    - body
+    - 2126
+    - 2126
+  label: 弘辯禪師說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-9
+    span:
+    - body
+    - 3013
+    - 3013
+  label: 黃檗希運禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-10
+    span:
+    - body
+    - 3060
+    - 3060
+  label: 寰中禪師復僧相
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-11
+    span:
+    - body
+    - 3168
+    - 3168
+  label: 溈山靈祐禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-12
+    span:
+    - body
+    - 4159
+    - 4159
+  label: 義玄禪師開法臨濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-13
+    span:
+    - body
+    - 7422
+    - 7422
+  label: 從諗禪師住趙州
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-14
+    span:
+    - body
+    - 8490
+    - 8490
+  label: 良价禪師開法洞山
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-15
+    span:
+    - body
+    - 9454
+    - 9454
+  label: 普化禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-16
+    span:
+    - body
+    - 9716
+    - 9716
+  label: 慧寂禪師開法仰山
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-17
+    span:
+    - body
+    - 11059
+    - 11059
+  label: 大慈山寰中禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-18
+    span:
+    - body
+    - 11628
+    - 11628
+  label: 道膺禪師住雲居
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-19
+    span:
+    - body
+    - 12511
+    - 12511
+  label: 全奯禪師住鄂州巖頭
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-20
+    span:
+    - body
+    - 12870
+    - 12870
+  label: 智廣禪師居九座山
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-21
+    span:
+    - body
+    - 13091
+    - 13091
+  label: 德山宣鑒禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-22
+    span:
+    - body
+    - 13179
+    - 13179
+  label: 鑒宗禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-23
+    span:
+    - body
+    - 14330
+    - 14330
+  label: 楚南禪師住千頃
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-24
+    span:
+    - body
+    - 14451
+    - 14451
+  label: 臨濟義玄禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-25
+    span:
+    - body
+    - 14937
+    - 14937
+  label: 良价禪師傳法本寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-26
+    span:
+    - body
+    - 15824
+    - 15824
+  label: 慶諸禪師復住石霜
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-27
+    span:
+    - body
+    - 15912
+    - 15912
+  label: 洞山良价禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-28
+    span:
+    - body
+    - 16239
+    - 16239
+  label: 本寂禪師開法曹山
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-29
+    span:
+    - body
+    - 17225
+    - 17225
+  label: 善會禪師開法夾山
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-30
+    span:
+    - body
+    - 17586
+    - 17586
+  label: 慧然禪師開法三聖
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-31
+    span:
+    - body
+    - 17895
+    - 17895
+  label: 義存禪師傳法文偃
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-32
+    span:
+    - body
+    - 18203
+    - 18203
+  label: 存獎禪師開法興化
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-33
+    span:
+    - body
+    - 18848
+    - 18848
+  label: 本空參道膺禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-34
+    span:
+    - body
+    - 19111
+    - 19111
+  label: 師備禪師開法玄沙
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-35
+    span:
+    - body
+    - 20486
+    - 20486
+  label: 睦州道明禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-36
+    span:
+    - body
+    - 20958
+    - 20958
+  label: 本空謁善會禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-37
+    span:
+    - body
+    - 21883
+    - 21883
+  label: 子湖利蹤禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-38
+    span:
+    - body
+    - 22114
+    - 22114
+  label: 文喜禪師住仁王
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-39
+    span:
+    - body
+    - 23156
+    - 23156
+  label: 慶諸禪師傳法傳法普聞
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-40
+    span:
+    - body
+    - 23866
+    - 23866
+  label: 大安禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-41
+    span:
+    - body
+    - 24436
+    - 24436
+  label: 元安禪師住洛浦
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-42
+    span:
+    - body
+    - 24565
+    - 24565
+  label: 巖頭全奯禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-43
+    span:
+    - body
+    - 25455
+    - 25455
+  label: 石霜慶諸禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-44
+    span:
+    - body
+    - 26600
+    - 26600
+  label: 仰山慧寂禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-45
+    span:
+    - body
+    - 27039
+    - 27039
+  label: 光湧遷慧寂塔
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-46
+    span:
+    - body
+    - 28223
+    - 28223
+  label: 吳越王賜洪諲號法濟
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-47
+    span:
+    - body
+    - 28346
+    - 28346
+  label: 灌溪志閑禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-48
+    span:
+    - body
+    - 28653
+    - 28653
+  label: 九峯通玄禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-49
+    span:
+    - body
+    - 29226
+    - 29226
+  label: 趙州從諗禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-50
+    span:
+    - body
+    - 29678
+    - 29678
+  label: 無著文喜禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-51
+    span:
+    - body
+    - 29776
+    - 29776
+  label: 曹山本寂禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-52
+    span:
+    - body
+    - 30032
+    - 30032
+  label: 雲居道膺禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 33
+    marker_id: KR6r0103_X_033-mulu-53
+    span:
+    - body
+    - 30527
+    - 30527
+  label: 義存師備說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-juan-start
+    span:
+    - body
+    - 0
+    - 27144
+  label: 佛祖綱目卷第三十四騰字號
+  type: juan
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 唐昭宗天祐元年～宋太祖乾德元年
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-2
+    span:
+    - body
+    - 226
+    - 226
+  label: 布袋和尚示現明州
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-3
+    span:
+    - body
+    - 764
+    - 764
+  label: 光湧禪師住石亭
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-4
+    span:
+    - body
+    - 925
+    - 925
+  label: 常通禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-5
+    span:
+    - body
+    - 963
+    - 963
+  label: 幼璋禪師住瑞龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-6
+    span:
+    - body
+    - 1798
+    - 1798
+  label: 德謙禪師住明招
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-7
+    span:
+    - body
+    - 2822
+    - 2822
+  label: 雪峯義存禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-8
+    span:
+    - body
+    - 4090
+    - 4090
+  label: 居遁禪師住龍牙
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-9
+    span:
+    - body
+    - 4308
+    - 4308
+  label: 慧棱禪師住長慶
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-10
+    span:
+    - body
+    - 5602
+    - 5602
+  label: 智暉禪師住重雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-11
+    span:
+    - body
+    - 5750
+    - 5750
+  label: 如訥禪師住道場
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-12
+    span:
+    - body
+    - 5793
+    - 5793
+  label: 投子山大同禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-13
+    span:
+    - body
+    - 5864
+    - 5864
+  label: 神晏禪師住鼓山
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-14
+    span:
+    - body
+    - 6368
+    - 6368
+  label: 慧顒禪師開法南院
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-15
+    span:
+    - body
+    - 7074
+    - 7074
+  label: 布袋和尚示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-16
+    span:
+    - body
+    - 7144
+    - 7144
+  label: 龍湖普聞禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-17
+    span:
+    - body
+    - 7865
+    - 7865
+  label: 桂琛禪師住地藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-18
+    span:
+    - body
+    - 8732
+    - 8732
+  label: 九峯道䖍禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-19
+    span:
+    - body
+    - 8805
+    - 8805
+  label: 道怤禪師住龍冊
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-20
+    span:
+    - body
+    - 9215
+    - 9215
+  label: 龍牙居遁禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-21
+    span:
+    - body
+    - 9310
+    - 9310
+  label: 行修禪師住南山
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-22
+    span:
+    - body
+    - 9897
+    - 9897
+  label: 休靜禪師說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-23
+    span:
+    - body
+    - 10172
+    - 10172
+  label: 興化存獎禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-24
+    span:
+    - body
+    - 10560
+    - 10560
+  label: 慧顒禪師傳法延沼
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-25
+    span:
+    - body
+    - 12503
+    - 12503
+  label: 桂琛禪師傳法文益
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-26
+    span:
+    - body
+    - 13162
+    - 13162
+  label: 瑞龍幻璋禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-27
+    span:
+    - body
+    - 13231
+    - 13231
+  label: 常覺禪師住普淨
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-28
+    span:
+    - body
+    - 14028
+    - 14028
+  label: 文偃禪師住靈樹
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-29
+    span:
+    - body
+    - 14455
+    - 14455
+  label: 延沼禪師住風穴
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-30
+    span:
+    - body
+    - 14543
+    - 14543
+  label: 長慶慧稜禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-31
+    span:
+    - body
+    - 14735
+    - 14735
+  label: 福州大章山契如菴主入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-32
+    span:
+    - body
+    - 14929
+    - 14929
+  label: 文偃禪師開法雲門
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-33
+    span:
+    - body
+    - 17667
+    - 17667
+  label: 文益禪師住崇壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-34
+    span:
+    - body
+    - 17975
+    - 17975
+  label: 延沼禪師開法風穴
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-35
+    span:
+    - body
+    - 19558
+    - 19558
+  label: 石亭光湧禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-36
+    span:
+    - body
+    - 19954
+    - 19954
+  label: 文益禪師開法清涼
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-37
+    span:
+    - body
+    - 20551
+    - 20551
+  label: 緣德禪師住圓通
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-38
+    span:
+    - body
+    - 20723
+    - 20723
+  label: 泰欽參文益禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-39
+    span:
+    - body
+    - 21976
+    - 21976
+  label: 志逢參德韶禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-40
+    span:
+    - body
+    - 22222
+    - 22222
+  label: 鼓山神宴禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-41
+    span:
+    - body
+    - 22256
+    - 22256
+  label: 明招德謙禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-42
+    span:
+    - body
+    - 22507
+    - 22507
+  label: 文偃禪師王宮說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-43
+    span:
+    - body
+    - 23844
+    - 23844
+  label: 雲門文偃禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-44
+    span:
+    - body
+    - 24517
+    - 24517
+  label: 長耳行修禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-45
+    span:
+    - body
+    - 24850
+    - 24850
+  label: 道潛禪師王宮說法
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-46
+    span:
+    - body
+    - 25157
+    - 25157
+  label: 南院慧顒禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-47
+    span:
+    - body
+    - 25400
+    - 25400
+  label: 道潛禪師住永明
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-48
+    span:
+    - body
+    - 25445
+    - 25445
+  label: 重雲智暉禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-49
+    span:
+    - body
+    - 25615
+    - 25615
+  label: 清凉文益禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-50
+    span:
+    - body
+    - 26197
+    - 26197
+  label: 吉州禾山無殷禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-51
+    span:
+    - body
+    - 26289
+    - 26289
+  label: 永明道潛禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 34
+    marker_id: KR6r0103_X_034-mulu-52
+    span:
+    - body
+    - 26361
+    - 26361
+  label: 延壽禪師住永明
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-juan-start
+    span:
+    - body
+    - 0
+    - 20352
+  label: 佛祖綱目卷第三十五致字號
+  type: juan
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋太祖乾德二年～宋仁宗天聖元年
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-2
+    span:
+    - body
+    - 118
+    - 118
+  label: 光祚禪師住智門
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-3
+    span:
+    - body
+    - 776
+    - 776
+  label: 惟善禪師住福昌
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-4
+    span:
+    - body
+    - 843
+    - 843
+  label: 志逢禪師住普門
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-5
+    span:
+    - body
+    - 990
+    - 990
+  label: 延沼禪師傳法省念
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-6
+    span:
+    - body
+    - 1600
+    - 1600
+  label: 德韶國師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-7
+    span:
+    - body
+    - 2032
+    - 2032
+  label: 道詮禪師住九峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-8
+    span:
+    - body
+    - 2232
+    - 2232
+  label: 風穴延沼禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-9
+    span:
+    - body
+    - 2382
+    - 2382
+  label: 永安禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-10
+    span:
+    - body
+    - 2496
+    - 2496
+  label: 省念禪師開法首山
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-11
+    span:
+    - body
+    - 2735
+    - 2735
+  label: 永明延壽禪師示生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-12
+    span:
+    - body
+    - 3016
+    - 3016
+  label: 竟欽禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-13
+    span:
+    - body
+    - 3301
+    - 3301
+  label: 道齊禪師住雲居
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-14
+    span:
+    - body
+    - 3669
+    - 3669
+  label: 自嚴尊者住黃石巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-15
+    span:
+    - body
+    - 3836
+    - 3836
+  label: 省念禪師傳法善昭
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-16
+    span:
+    - body
+    - 4097
+    - 4097
+  label: 志逢禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-17
+    span:
+    - body
+    - 4149
+    - 4149
+  label: 省念禪師傳法元璉
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-18
+    span:
+    - body
+    - 4384
+    - 4384
+  label: 省念禪師傳法歸省
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-19
+    span:
+    - body
+    - 4690
+    - 4690
+  label: 香林院澄遠禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-20
+    span:
+    - body
+    - 5026
+    - 5026
+  label: 寶雲義通法師示生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-21
+    span:
+    - body
+    - 5282
+    - 5282
+  label: 省念禪師傳法智嵩
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-22
+    span:
+    - body
+    - 5531
+    - 5531
+  label: 烏巨儀宴禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-23
+    span:
+    - body
+    - 6138
+    - 6138
+  label: 洞山守初禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-24
+    span:
+    - body
+    - 6255
+    - 6255
+  label: 自嚴尊者遊盤古山
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-25
+    span:
+    - body
+    - 6311
+    - 6311
+  label: 省念禪師傳法蘊聰
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-26
+    span:
+    - body
+    - 6551
+    - 6551
+  label: 清皎禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-27
+    span:
+    - body
+    - 6691
+    - 6691
+  label: 首山省念禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-28
+    span:
+    - body
+    - 7116
+    - 7116
+  label: 善昭禪師開法汾州
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-29
+    span:
+    - body
+    - 8323
+    - 8323
+  label: 上方遇安禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-30
+    span:
+    - body
+    - 8680
+    - 8680
+  label: 鄭工部謁善昭禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-31
+    span:
+    - body
+    - 8967
+    - 8967
+  label: 雲居道齊禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-32
+    span:
+    - body
+    - 9183
+    - 9183
+  label: 警玄禪師住大陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-33
+    span:
+    - body
+    - 9657
+    - 9657
+  label: 蘊聰禪師住谷隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-34
+    span:
+    - body
+    - 9844
+    - 9844
+  label: 遵式法師歸天台
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-35
+    span:
+    - body
+    - 9960
+    - 9960
+  label: 元璉禪師住廣慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-36
+    span:
+    - body
+    - 11012
+    - 11012
+  label: 清剖參警玄禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-37
+    span:
+    - body
+    - 11297
+    - 11297
+  label: 本先禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-38
+    span:
+    - body
+    - 11453
+    - 11453
+  label: 曉聰禪師住洞山
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-39
+    span:
+    - body
+    - 12537
+    - 12537
+  label: 許式居士參曉聰禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-40
+    span:
+    - body
+    - 13044
+    - 13044
+  label: 曇頴參蘊聰禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-41
+    span:
+    - body
+    - 14042
+    - 14042
+  label: 五祖師戒禪師勘驗齊岳
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-42
+    span:
+    - body
+    - 14248
+    - 14248
+  label: 重顯參光祚禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-43
+    span:
+    - body
+    - 14529
+    - 14529
+  label: 李端愿居士參曇頴禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-44
+    span:
+    - body
+    - 14858
+    - 14858
+  label: 南安自嚴禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-45
+    span:
+    - body
+    - 15065
+    - 15065
+  label: 守芝禪師住大愚
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-46
+    span:
+    - body
+    - 15422
+    - 15422
+  label: 德聰禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-47
+    span:
+    - body
+    - 16903
+    - 16903
+  label: 洪諲禪師說法智度
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-48
+    span:
+    - body
+    - 17609
+    - 17609
+  label: 重顯禪師出世翠峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-49
+    span:
+    - body
+    - 18787
+    - 18787
+  label: 省常法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-50
+    span:
+    - body
+    - 18935
+    - 18935
+  label: 警玄禪師傳法法遠
+  type: mulu
+  level: 1
+- ref:
+    seq: 35
+    marker_id: KR6r0103_X_035-mulu-51
+    span:
+    - body
+    - 19143
+    - 19143
+  label: 重顯禪師開法雪竇
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-juan-start
+    span:
+    - body
+    - 0
+    - 32140
+  label: 佛祖綱目卷第三十六雨字號
+  type: juan
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋仁宗天聖二年～元豐六年
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-2
+    span:
+    - body
+    - 78
+    - 78
+  label: 楚圓謁洪諲禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-3
+    span:
+    - body
+    - 459
+    - 459
+  label: 汾州善昭禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-4
+    span:
+    - body
+    - 674
+    - 674
+  label: 楚圓禪師開法道吾
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-5
+    span:
+    - body
+    - 1090
+    - 1090
+  label: 慧覺禪師住瑯琊
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-6
+    span:
+    - body
+    - 1500
+    - 1500
+  label: 義懷禪師開法鐵佛
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-7
+    span:
+    - body
+    - 1903
+    - 1903
+  label: 大陽警玄禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-8
+    span:
+    - body
+    - 2396
+    - 2396
+  label: 守芝禪師開法翠巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-9
+    span:
+    - body
+    - 3399
+    - 3399
+  label: 守芝禪師傳法文悅
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-10
+    span:
+    - body
+    - 3825
+    - 3825
+  label: 法智知禮法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-11
+    span:
+    - body
+    - 3897
+    - 3897
+  label: 自寶謁曉聰禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-12
+    span:
+    - body
+    - 4086
+    - 4086
+  label: 子璿參慧覺禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-13
+    span:
+    - body
+    - 4978
+    - 4978
+  label: 楚圓禪師住石霜
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-14
+    span:
+    - body
+    - 5244
+    - 5244
+  label: 楚圓禪師傳法方會
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-15
+    span:
+    - body
+    - 5966
+    - 5966
+  label: 谷泉禪師住保真
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-16
+    span:
+    - body
+    - 6169
+    - 6169
+  label: 五祖師戒禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-17
+    span:
+    - body
+    - 6262
+    - 6262
+  label: 楚圓禪師住福嚴
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-18
+    span:
+    - body
+    - 7023
+    - 7023
+  label: 楚圓禪師至京師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-19
+    span:
+    - body
+    - 7884
+    - 7884
+  label: 慈明楚圓禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-20
+    span:
+    - body
+    - 8811
+    - 8811
+  label: 思廣禪師傳法承皓
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-21
+    span:
+    - body
+    - 8880
+    - 8880
+  label: 慧南禪師開法同安
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-22
+    span:
+    - body
+    - 9039
+    - 9039
+  label: 薦福承古禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-23
+    span:
+    - body
+    - 9108
+    - 9108
+  label: 方會禪師開法雲蓋
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-24
+    span:
+    - body
+    - 9673
+    - 9673
+  label: 義懷禪師傳法法秀
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-25
+    span:
+    - body
+    - 10061
+    - 10061
+  label: 惟正禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-26
+    span:
+    - body
+    - 11055
+    - 11055
+  label: 楊岐方會禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-27
+    span:
+    - body
+    - 11206
+    - 11206
+  label: 懷璉禪師開法淨因
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-28
+    span:
+    - body
+    - 11648
+    - 11648
+  label: 慧南禪師得游戲三昧
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-29
+    span:
+    - body
+    - 12471
+    - 12471
+  label: 守端禪師開法江州承天寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-30
+    span:
+    - body
+    - 12500
+    - 12500
+  label: 雪竇重顯禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-31
+    span:
+    - body
+    - 13056
+    - 13056
+  label: 守端禪師住圓通
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-32
+    span:
+    - body
+    - 13439
+    - 13439
+  label: 慧南禪師住積翠
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-33
+    span:
+    - body
+    - 13824
+    - 13824
+  label: 守端禪師開法白雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-34
+    span:
+    - body
+    - 14723
+    - 14723
+  label: 慧南禪師傳法行偉
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-35
+    span:
+    - body
+    - 15619
+    - 15619
+  label: 洪英謁可真禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-36
+    span:
+    - body
+    - 15704
+    - 15704
+  label: 慶閑參慧南禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-37
+    span:
+    - body
+    - 16189
+    - 16189
+  label: 達觀曇頴禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-38
+    span:
+    - body
+    - 16743
+    - 16743
+  label: 契嵩禪師進傳法正宗記
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-39
+    span:
+    - body
+    - 18371
+    - 18371
+  label: 宋仁宗賜傳法正宗記等書入藏
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-40
+    span:
+    - body
+    - 19840
+    - 19840
+  label: 元淨法師住天竺
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-41
+    span:
+    - body
+    - 20060
+    - 20060
+  label: 法遠禪師退居會聖巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-42
+    span:
+    - body
+    - 20904
+    - 20904
+  label: 守端禪師傳法法演
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-43
+    span:
+    - body
+    - 21605
+    - 21605
+  label: 惟勝禪師住黃檗
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-44
+    span:
+    - body
+    - 22408
+    - 22408
+  label: 慧南禪師住黃龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-45
+    span:
+    - body
+    - 22946
+    - 22946
+  label: 夏倚居士參祖心禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-46
+    span:
+    - body
+    - 23273
+    - 23273
+  label: 德普參慧南禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-47
+    span:
+    - body
+    - 23660
+    - 23660
+  label: 黃龍慧南禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-48
+    span:
+    - body
+    - 24173
+    - 24173
+  label: 承皓禪師分座谷隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-49
+    span:
+    - body
+    - 24379
+    - 24379
+  label: 居訥禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-50
+    span:
+    - body
+    - 25092
+    - 25092
+  label: 白雲守端禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-51
+    span:
+    - body
+    - 25130
+    - 25130
+  label: 克文禪師開法聖壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-52
+    span:
+    - body
+    - 25917
+    - 25917
+  label: 明教契嵩禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-53
+    span:
+    - body
+    - 26073
+    - 26073
+  label: 海月慧辯法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-54
+    span:
+    - body
+    - 26694
+    - 26694
+  label: 淨端禪師住湖州西余
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-55
+    span:
+    - body
+    - 27098
+    - 27098
+  label: 僧印禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-56
+    span:
+    - body
+    - 27170
+    - 27170
+  label: 吳恂居士參祖心禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-57
+    span:
+    - body
+    - 28255
+    - 28255
+  label: 承皓禪師開法大陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-58
+    span:
+    - body
+    - 28700
+    - 28700
+  label: 承皓禪師住玉泉
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-59
+    span:
+    - body
+    - 30269
+    - 30269
+  label: 慶閑禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-60
+    span:
+    - body
+    - 31114
+    - 31114
+  label: 宗本禪師住穹窿福臻
+  type: mulu
+  level: 1
+- ref:
+    seq: 36
+    marker_id: KR6r0103_X_036-mulu-61
+    span:
+    - body
+    - 31882
+    - 31882
+  label: 投子義青禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-juan-start
+    span:
+    - body
+    - 0
+    - 25190
+  label: 佛祖綱目卷第三十七之上露字號
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋神宗元豐七年～徽宗政和三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-2
+    span:
+    - body
+    - 62
+    - 62
+  label: 宗本禪師住慧林
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-3
+    span:
+    - body
+    - 1430
+    - 1430
+  label: 清遠參法演禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-4
+    span:
+    - body
+    - 2163
+    - 2163
+  label: 克文禪師住報寧
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-5
+    span:
+    - body
+    - 2879
+    - 2879
+  label: 宗本禪師還吳
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-6
+    span:
+    - body
+    - 3573
+    - 3573
+  label: 從悅禪師住兜率院
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-7
+    span:
+    - body
+    - 3894
+    - 3894
+  label: 法演禪師開法白雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-8
+    span:
+    - body
+    - 5194
+    - 5194
+  label: 宗顯參純白禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-9
+    span:
+    - body
+    - 5797
+    - 5797
+  label: 克文禪師住歸宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-10
+    span:
+    - body
+    - 6164
+    - 6164
+  label: 禾山德普禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-11
+    span:
+    - body
+    - 7588
+    - 7588
+  label: 善本禪師住法雲
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-12
+    span:
+    - body
+    - 7794
+    - 7794
+  label: 可久法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-13
+    span:
+    - body
+    - 8230
+    - 8230
+  label: 法演禪師傳法克勤
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-14
+    span:
+    - body
+    - 9947
+    - 9947
+  label: 宗顯參法演禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-15
+    span:
+    - body
+    - 11446
+    - 11446
+  label: 克文禪師住石門
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-16
+    span:
+    - body
+    - 12078
+    - 12078
+  label: 報恩禪師論三教大要
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-17
+    span:
+    - body
+    - 13965
+    - 13965
+  label: 佛印了元禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-18
+    span:
+    - body
+    - 14902
+    - 14902
+  label: 慧懃禪師住舒州太平
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-19
+    span:
+    - body
+    - 15112
+    - 15112
+  label: 惟清禪師住黃龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-20
+    span:
+    - body
+    - 15432
+    - 15432
+  label: 圓照宗本禪師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-21
+    span:
+    - body
+    - 15670
+    - 15670
+  label: 表自參克勤禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-22
+    span:
+    - body
+    - 16245
+    - 16245
+  label: 晦堂祖心禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-23
+    span:
+    - body
+    - 16538
+    - 16538
+  label: 有嚴法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-24
+    span:
+    - body
+    - 17082
+    - 17082
+  label: 真淨克文禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-25
+    span:
+    - body
+    - 17488
+    - 17488
+  label: 圓璣禪師住保寧
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-26
+    span:
+    - body
+    - 18028
+    - 18028
+  label: 五祖法演禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-27
+    span:
+    - body
+    - 18941
+    - 18941
+  label: 克勤禪師開法昭覺
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-28
+    span:
+    - body
+    - 20130
+    - 20130
+  label: 清遠禪師住龍門
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-29
+    span:
+    - body
+    - 21192
+    - 21192
+  label: 悟新禪師住黃龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-30
+    span:
+    - body
+    - 22645
+    - 22645
+  label: 文準師開法雲巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-31
+    span:
+    - body
+    - 22805
+    - 22805
+  label: 宗杲參文準禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-32
+    span:
+    - body
+    - 23309
+    - 23309
+  label: 佛心才參惟清禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-33
+    span:
+    - body
+    - 24287
+    - 24287
+  label: 悟新禪師謁守智
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-34
+    span:
+    - body
+    - 24495
+    - 24495
+  label: 慧洪禪師閱偈有省
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_037a-mulu-35
+    span:
+    - body
+    - 24981
+    - 24981
+  label: 克勤禪師傳法紹隆
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-juan-start
+    span:
+    - body
+    - 0
+    - 25667
+  label: 佛祖綱目卷第三十七之下露字號
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋徽宗政和四年～高宗紹興十三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-2
+    span:
+    - body
+    - 57
+    - 57
+  label: 守智禪師住開福
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-3
+    span:
+    - body
+    - 243
+    - 243
+  label: 黃龍悟新禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-4
+    span:
+    - body
+    - 390
+    - 390
+  label: 慧懃禪師住蔣山
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-5
+    span:
+    - body
+    - 1048
+    - 1048
+  label: 慧洪禪師作二大士像贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-6
+    span:
+    - body
+    - 2054
+    - 2054
+  label: 法海立禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-7
+    span:
+    - body
+    - 4931
+    - 4931
+  label: 芙蓉道楷禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-8
+    span:
+    - body
+    - 5564
+    - 5564
+  label: 汝州天寧明禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-9
+    span:
+    - body
+    - 5851
+    - 5851
+  label: 宗杲謁張商英
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-10
+    span:
+    - body
+    - 7164
+    - 7164
+  label: 德止禪師住圓通
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-11
+    span:
+    - body
+    - 7401
+    - 7401
+  label: 懷深慈受禪師住慧林
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-12
+    span:
+    - body
+    - 8500
+    - 8500
+  label: 克勤禪師命紹隆分座
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-13
+    span:
+    - body
+    - 8703
+    - 8703
+  label: 守卓禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-14
+    span:
+    - body
+    - 8947
+    - 8947
+  label: 克勤禪師示紹隆法語
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-15
+    span:
+    - body
+    - 9415
+    - 9415
+  label: 克勤禪師傳法宗杲
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-16
+    span:
+    - body
+    - 11171
+    - 11171
+  label: 李彌遜參克勤禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-17
+    span:
+    - body
+    - 11676
+    - 11676
+  label: 道川參繼成禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-18
+    span:
+    - body
+    - 12581
+    - 12581
+  label: 克勤禪師住雲居
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-19
+    span:
+    - body
+    - 13084
+    - 13084
+  label: 正覺禪師住天童
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-20
+    span:
+    - body
+    - 13843
+    - 13843
+  label: 慧蘭禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-21
+    span:
+    - body
+    - 14155
+    - 14155
+  label: 士珪禪師住鴈蕩能仁
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-22
+    span:
+    - body
+    - 14760
+    - 14760
+  label: 紹隆禪師開法虎丘
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-23
+    span:
+    - body
+    - 15265
+    - 15265
+  label: 宗杲禪師說法廣因
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-24
+    span:
+    - body
+    - 17626
+    - 17626
+  label: 居靜禪師住東巖
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-25
+    span:
+    - body
+    - 18627
+    - 18627
+  label: 圓悟克勤禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-26
+    span:
+    - body
+    - 18837
+    - 18837
+  label: 空首座寓古田秀峯
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-27
+    span:
+    - body
+    - 18985
+    - 18985
+  label: 宗杲禪師開法徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-28
+    span:
+    - body
+    - 22507
+    - 22507
+  label: 道謙參宗杲禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-29
+    span:
+    - body
+    - 22889
+    - 22889
+  label: 法忠禪師住勝業
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-30
+    span:
+    - body
+    - 23032
+    - 23032
+  label: 薦福悟本訪道謙
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-31
+    span:
+    - body
+    - 24547
+    - 24547
+  label: 趙令衿居士謁宗杲禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-32
+    span:
+    - body
+    - 24833
+    - 24833
+  label: 性空妙普菴主入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_037b-mulu-33
+    span:
+    - body
+    - 25306
+    - 25306
+  label: 法忠禪師傳法印肅
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-juan-start
+    span:
+    - body
+    - 0
+    - 17665
+  label: 佛祖綱目卷第三十八結字號
+  type: juan
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋高宗紹興十四年。金皇統四年～宋寧宗嘉泰三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-2
+    span:
+    - body
+    - 101
+    - 101
+  label: 清了禪師住補陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-3
+    span:
+    - body
+    - 269
+    - 269
+  label: 道行禪師住烏巨
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-4
+    span:
+    - body
+    - 2075
+    - 2075
+  label: 淨曇禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-5
+    span:
+    - body
+    - 2607
+    - 2607
+  label: 祖元禪師住能仁
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-6
+    span:
+    - body
+    - 3879
+    - 3879
+  label: 佛智端󱚉禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-7
+    span:
+    - body
+    - 4109
+    - 4109
+  label: 曾開居士參慧遠禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-8
+    span:
+    - body
+    - 4594
+    - 4594
+  label: 景深禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-9
+    span:
+    - body
+    - 4688
+    - 4688
+  label: 印肅禪師住慈化
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-10
+    span:
+    - body
+    - 5546
+    - 5546
+  label: 宗杲禪師寄頌曇華
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-11
+    span:
+    - body
+    - 5693
+    - 5693
+  label: 宗杲禪師住阿育
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-12
+    span:
+    - body
+    - 6350
+    - 6350
+  label: 天童正覺禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-13
+    span:
+    - body
+    - 6587
+    - 6587
+  label: 宗杲禪師開法徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-14
+    span:
+    - body
+    - 8306
+    - 8306
+  label: 黃彥節居士參宗杲禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-15
+    span:
+    - body
+    - 8870
+    - 8870
+  label: 龍舒居士王日休述淨土文
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-16
+    span:
+    - body
+    - 9394
+    - 9394
+  label: 孝宗賜宗杲法號
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-17
+    span:
+    - body
+    - 9469
+    - 9469
+  label: 應菴曇華禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-18
+    span:
+    - body
+    - 10083
+    - 10083
+  label: 大慧宗杲禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-19
+    span:
+    - body
+    - 10874
+    - 10874
+  label: 印肅禪師隱居南山
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-20
+    span:
+    - body
+    - 11041
+    - 11041
+  label: 印肅禪師還慈化
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-21
+    span:
+    - body
+    - 11150
+    - 11150
+  label: 道昌禪師住淨慈
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-22
+    span:
+    - body
+    - 11176
+    - 11176
+  label: 德光禪師住天寧
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-23
+    span:
+    - body
+    - 11224
+    - 11224
+  label: 普菴印肅禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-24
+    span:
+    - body
+    - 11382
+    - 11382
+  label: 尼無著妙總禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-25
+    span:
+    - body
+    - 11631
+    - 11631
+  label: 慧遠禪師說法王宮
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-26
+    span:
+    - body
+    - 12217
+    - 12217
+  label: 龍舒居士王日休往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-27
+    span:
+    - body
+    - 12344
+    - 12344
+  label: 佛海慧遠禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-28
+    span:
+    - body
+    - 13318
+    - 13318
+  label: 松窓居士錢端禮入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-29
+    span:
+    - body
+    - 13588
+    - 13588
+  label: 德光禪師住阿育
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-30
+    span:
+    - body
+    - 14549
+    - 14549
+  label: 可觀法師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-31
+    span:
+    - body
+    - 14676
+    - 14676
+  label: 楚明禪師序圓覺經註
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-32
+    span:
+    - body
+    - 14985
+    - 14985
+  label: 楚明禪師退居別峯
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-33
+    span:
+    - body
+    - 15211
+    - 15211
+  label: 寶印楚明禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-34
+    span:
+    - body
+    - 15288
+    - 15288
+  label: 塗毒智䇿禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-35
+    span:
+    - body
+    - 15381
+    - 15381
+  label: 德光禪師住徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-36
+    span:
+    - body
+    - 15425
+    - 15425
+  label: 德光禪師還阿育
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-37
+    span:
+    - body
+    - 16145
+    - 16145
+  label: 崇岳禪師住靈隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-38
+    span:
+    - body
+    - 17115
+    - 17115
+  label: 笑翁妙堪參淨全禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-39
+    span:
+    - body
+    - 17163
+    - 17163
+  label: 崇岳禪師退居東菴
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-40
+    span:
+    - body
+    - 17199
+    - 17199
+  label: 松源崇岳禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 38
+    marker_id: KR6r0103_X_038-mulu-41
+    span:
+    - body
+    - 17315
+    - 17315
+  label: 佛照德光禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-juan-start
+    span:
+    - body
+    - 0
+    - 10083
+  label: 佛祖綱目卷第三十九為字號
+  type: juan
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋寧宗嘉泰四年起。金泰和四年～宋理宗景定四年。元世祖中統四年
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-2
+    span:
+    - body
+    - 139
+    - 139
+  label: 佛光道悟禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-3
+    span:
+    - body
+    - 592
+    - 592
+  label: 可宣禪師住徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-4
+    span:
+    - body
+    - 680
+    - 680
+  label: 錢象祖居士往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-5
+    span:
+    - body
+    - 1745
+    - 1745
+  label: 藏叟善珍禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-6
+    span:
+    - body
+    - 1820
+    - 1820
+  label: 印簡侍中觀沼禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-7
+    span:
+    - body
+    - 2124
+    - 2124
+  label: 中和璋禪師傳法印簡
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-8
+    span:
+    - body
+    - 2810
+    - 2810
+  label: 萬松行秀禪師評唱天童頌古
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-9
+    span:
+    - body
+    - 3065
+    - 3065
+  label: 師範禪師住徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-10
+    span:
+    - body
+    - 3463
+    - 3463
+  label: 印簡禪師說法大慶壽
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-11
+    span:
+    - body
+    - 3608
+    - 3608
+  label: 玅峯善禪師傳法宗鍪
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-12
+    span:
+    - body
+    - 4528
+    - 4528
+  label: 道冲禪師住天童
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-13
+    span:
+    - body
+    - 4772
+    - 4772
+  label: 護必烈參印簡禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-14
+    span:
+    - body
+    - 5094
+    - 5094
+  label: 宗鍪禪師結菴佛頂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-15
+    span:
+    - body
+    - 5859
+    - 5859
+  label: 笑翁妙堪禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-16
+    span:
+    - body
+    - 5945
+    - 5945
+  label: 無準師範禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-17
+    span:
+    - body
+    - 6223
+    - 6223
+  label: 道冲禪師住徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-18
+    span:
+    - body
+    - 6308
+    - 6308
+  label: 癡絕道冲禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-19
+    span:
+    - body
+    - 6446
+    - 6446
+  label: 祖欽禪師住龍興
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-20
+    span:
+    - body
+    - 7914
+    - 7914
+  label: 海雲印簡禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-21
+    span:
+    - body
+    - 7988
+    - 7988
+  label: 原妙立限學禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-22
+    span:
+    - body
+    - 8601
+    - 8601
+  label: 原玅參斷橋玅倫禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-23
+    span:
+    - body
+    - 8695
+    - 8695
+  label: 原玅參祖欽禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-24
+    span:
+    - body
+    - 8792
+    - 8792
+  label: 祖欽禪師傳法原妙
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-25
+    span:
+    - body
+    - 8980
+    - 8980
+  label: 偃溪廣聞禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 39
+    marker_id: KR6r0103_X_039-mulu-26
+    span:
+    - body
+    - 9512
+    - 9512
+  label: 栯堂禪師山居詩
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-juan-start
+    span:
+    - body
+    - 0
+    - 9522
+  label: 佛祖綱目卷第四十霜字號
+  type: juan
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 宋理宗景定五年。元世祖至元元年～元英宗至治三年
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-2
+    span:
+    - body
+    - 115
+    - 115
+  label: 如珏禪師住徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-3
+    span:
+    - body
+    - 172
+    - 172
+  label: 至溫禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-4
+    span:
+    - body
+    - 345
+    - 345
+  label: 祖欽禪師住仰山
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-5
+    span:
+    - body
+    - 602
+    - 602
+  label: 原玅通嗣書
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-6
+    span:
+    - body
+    - 1501
+    - 1501
+  label: 持定參祖欽禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-7
+    span:
+    - body
+    - 1746
+    - 1746
+  label: 原妙禪師開法雙髻峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-8
+    span:
+    - body
+    - 1993
+    - 1993
+  label: 虗舟普度禪師住徑山
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-9
+    span:
+    - body
+    - 2103
+    - 2103
+  label: 虗舟普度禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-10
+    span:
+    - body
+    - 2473
+    - 2473
+  label: 原妙禪師入死關
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-11
+    span:
+    - body
+    - 2719
+    - 2719
+  label: 祖欽禪師傳法持定
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-12
+    span:
+    - body
+    - 3044
+    - 3044
+  label: 原妙禪師傳法了義
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-13
+    span:
+    - body
+    - 3674
+    - 3674
+  label: 友雲宗鍪禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-14
+    span:
+    - body
+    - 4111
+    - 4111
+  label: 玅高禪師闡明禪宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-15
+    span:
+    - body
+    - 4578
+    - 4578
+  label: 原妙禪師傳法明本
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-16
+    span:
+    - body
+    - 4803
+    - 4803
+  label: 高峯原妙禪師示寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-17
+    span:
+    - body
+    - 5112
+    - 5112
+  label: 明本禪師結菴平江
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-18
+    span:
+    - body
+    - 5608
+    - 5608
+  label: 及菴禪師傳法清珙
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-19
+    span:
+    - body
+    - 5875
+    - 5875
+  label: 元長參明本禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-20
+    span:
+    - body
+    - 6100
+    - 6100
+  label: 持定禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-21
+    span:
+    - body
+    - 6172
+    - 6172
+  label: 清珙禪師卓菴霞霧
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-22
+    span:
+    - body
+    - 6240
+    - 6240
+  label: 明本禪師傳法元長
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-23
+    span:
+    - body
+    - 6465
+    - 6465
+  label: 祖燈禪師住上雲峰
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-24
+    span:
+    - body
+    - 7742
+    - 7742
+  label: 日本印原參明本禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-25
+    span:
+    - body
+    - 8108
+    - 8108
+  label: 晦機元熈禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-26
+    span:
+    - body
+    - 8366
+    - 8366
+  label: 永寧禪師住廣德實相寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-27
+    span:
+    - body
+    - 8875
+    - 8875
+  label: 明本禪師命惟則分座
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-28
+    span:
+    - body
+    - 8941
+    - 8941
+  label: 永寧禪師住龍池
+  type: mulu
+  level: 1
+- ref:
+    seq: 40
+    marker_id: KR6r0103_X_040-mulu-29
+    span:
+    - body
+    - 8988
+    - 8988
+  label: 中峯明本禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-juan-start
+    span:
+    - body
+    - 0
+    - 25204
+  label: 佛祖綱目卷第四十一金字號
+  type: juan
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 元泰定元年～皇明洪武十六年
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-2
+    span:
+    - body
+    - 67
+    - 67
+  label: 行端禪師傳法梵琦
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-3
+    span:
+    - body
+    - 451
+    - 451
+  label: 水盛禪師隱居南巢
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-4
+    span:
+    - body
+    - 1232
+    - 1232
+  label: 了義禪師開法師子正宗禪寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-5
+    span:
+    - body
+    - 1860
+    - 1860
+  label: 元長禪師開法伏龍山
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-6
+    span:
+    - body
+    - 2109
+    - 2109
+  label: 慧照禪師出世樂清明慶
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-7
+    span:
+    - body
+    - 2360
+    - 2360
+  label: 水盛禪師住西湖玅果
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-8
+    span:
+    - body
+    - 2529
+    - 2529
+  label: 宋濂居士參元長禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-9
+    span:
+    - body
+    - 3275
+    - 3275
+  label: 世愚禪師住烏石
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-10
+    span:
+    - body
+    - 3780
+    - 3780
+  label: 紹大禪師出世烏龍山
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-11
+    span:
+    - body
+    - 4027
+    - 4027
+  label: 可傳參元長禪師
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-12
+    span:
+    - body
+    - 4112
+    - 4112
+  label: 斷崖了義禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-13
+    span:
+    - body
+    - 4350
+    - 4350
+  label: 無見先覩禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-14
+    span:
+    - body
+    - 4426
+    - 4426
+  label: 梵琦禪師主杭州報國
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-15
+    span:
+    - body
+    - 4914
+    - 4914
+  label: 元長禪師傳法德然
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-16
+    span:
+    - body
+    - 5261
+    - 5261
+  label: 大訢禪師傳法懷渭
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-17
+    span:
+    - body
+    - 5490
+    - 5490
+  label: 曇噩禪師住瑞龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-18
+    span:
+    - body
+    - 5578
+    - 5578
+  label: 可授禪師出世大雄山
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-19
+    span:
+    - body
+    - 5729
+    - 5729
+  label: 紹大禪師主金華廣福
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-20
+    span:
+    - body
+    - 5775
+    - 5775
+  label: 元叟行端禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-21
+    span:
+    - body
+    - 5951
+    - 5951
+  label: 惟則禪師住菩提正宗寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-22
+    span:
+    - body
+    - 7197
+    - 7197
+  label: 永寧禪師退歸龍池
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-23
+    span:
+    - body
+    - 7297
+    - 7297
+  label: 智度禪師還福林
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-24
+    span:
+    - body
+    - 7683
+    - 7683
+  label: 懷信禪師主天童
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-25
+    span:
+    - body
+    - 7709
+    - 7709
+  label: 世愚禪師主石溪
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-26
+    span:
+    - body
+    - 7750
+    - 7750
+  label: 竺源水盛禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-27
+    span:
+    - body
+    - 8716
+    - 8716
+  label: 寶金禪師至燕京
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-28
+    span:
+    - body
+    - 9600
+    - 9600
+  label: 世愚禪師還烏石山
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-29
+    span:
+    - body
+    - 9846
+    - 9846
+  label: 守貴禪師住天龍
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-30
+    span:
+    - body
+    - 10502
+    - 10502
+  label: 明德禪師住松江東禪
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-31
+    span:
+    - body
+    - 10971
+    - 10971
+  label: 蘭室馨禪師住清隱
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-32
+    span:
+    - body
+    - 12372
+    - 12372
+  label: 自緣禪師結菴古寺
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-33
+    span:
+    - body
+    - 12658
+    - 12658
+  label: 輔良禪師住天童
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-34
+    span:
+    - body
+    - 12686
+    - 12686
+  label: 慧照禪師住寶陀
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-35
+    span:
+    - body
+    - 12932
+    - 12932
+  label: 慧照禪師住阿育
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-36
+    span:
+    - body
+    - 13347
+    - 13347
+  label: 力金禪師住瑞光
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-37
+    span:
+    - body
+    - 13571
+    - 13571
+  label: 千巖元長禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-38
+    span:
+    - body
+    - 14277
+    - 14277
+  label: 古鼎祖銘禪師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-39
+    span:
+    - body
+    - 14830
+    - 14830
+  label: 必才法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-40
+    span:
+    - body
+    - 15215
+    - 15215
+  label: 崇󱚉禪師住圓通
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-41
+    span:
+    - body
+    - 15575
+    - 15575
+  label: 竺遠正源禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-42
+    span:
+    - body
+    - 15860
+    - 15860
+  label: 永寧禪師住慈慧
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-43
+    span:
+    - body
+    - 15938
+    - 15938
+  label: 松隱茂禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-44
+    span:
+    - body
+    - 16056
+    - 16056
+  label: 明德禪師住淨慈
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-45
+    span:
+    - body
+    - 16099
+    - 16099
+  label: 𠃔清禪師建法海精舍
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-46
+    span:
+    - body
+    - 16497
+    - 16497
+  label: 洪武元年開善世院
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-47
+    span:
+    - body
+    - 17355
+    - 17355
+  label: 無盡祖燈禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-48
+    span:
+    - body
+    - 17961
+    - 17961
+  label: 白雲智度禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-49
+    span:
+    - body
+    - 18262
+    - 18262
+  label: 介菴輔良禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-50
+    span:
+    - body
+    - 18479
+    - 18479
+  label: 楚石梵琦禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-51
+    span:
+    - body
+    - 19005
+    - 19005
+  label: 洪武五年建廣薦法會
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-52
+    span:
+    - body
+    - 20216
+    - 20216
+  label: 無夢曇噩禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-53
+    span:
+    - body
+    - 20716
+    - 20716
+  label: 印原禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-54
+    span:
+    - body
+    - 22414
+    - 22414
+  label: 德隱普仁禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-55
+    span:
+    - body
+    - 22999
+    - 22999
+  label: 明叟昌禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-56
+    span:
+    - body
+    - 23110
+    - 23110
+  label: 樸隱元瀞禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-57
+    span:
+    - body
+    - 23697
+    - 23697
+  label: 東溟慧日法師往生淨土
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-58
+    span:
+    - body
+    - 24020
+    - 24020
+  label: 萬峯時蔚禪師入寂
+  type: mulu
+  level: 1
+- ref:
+    seq: 41
+    marker_id: KR6r0103_X_041-mulu-59
+    span:
+    - body
+    - 24570
+    - 24570
+  label: No. 1594-H
+  type: mulu
+  level: 1
+hash: sha256:68fade5bcc06febd55f2cec941f59e49cf84bad80ee21cc360ff5369c12229c9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -8,8 +8,8 @@ body:
   hash: sha256:07c6f45ef83ad83025166dd6f29aea4abf8092644ad10951fcda532e08966d16
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十三辰字號, id: KR6r0103_X_013-juan-start, juan_n: '013', jhead: 佛祖綱目卷第十三辰字號}
-  - {type: 其他, offset: 0, content: 周顯王十二年～周赧王十七年, id: KR6r0103_X_013-mulu-1, level: '1'}
-  - {type: 其他, offset: 31, content: 十二祖馬鳴傳法迦毗摩羅, id: KR6r0103_X_013-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周顯王十二年～周赧王十七年, id: KR6r0103_X_013-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 31, content: 十二祖馬鳴傳法迦毗摩羅, id: KR6r0103_X_013-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 580, content: 佛祖綱目卷第十三, id: KR6r0103_X_013-juan-end, juan_n: '013', jhead: 佛祖綱目卷第十三}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:68ef6297d3451190b727d4e7f9635ad25fc563976666989f44b2973c5b3083c3
+hash: sha256:499ce4badbdc873356ecf6171fb0dffbf4302e0026d6c0b87de2692f886fa4d4

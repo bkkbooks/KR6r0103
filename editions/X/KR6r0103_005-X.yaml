@@ -8,10 +8,10 @@ body:
   hash: sha256:2056e71ae562d682b0b7e08e28b7f0951b6b8ceeb37fa5445f5fc9891cebe44e
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第五宇字號, id: KR6r0103_X_005-juan-start, juan_n: '005', jhead: 佛祖綱目卷第五宇字號}
-  - {type: 其他, offset: 0, content: 周共和五年～周幽王四年, id: KR6r0103_X_005-mulu-1, level: '1'}
-  - {type: 其他, offset: 28, content: 三祖商那和修傳法優波毱多, id: KR6r0103_X_005-mulu-2, level: '2'}
-  - {type: 其他, offset: 622, content: 阿育王造塔緣起, id: KR6r0103_X_005-mulu-3, level: '2'}
-  - {type: 其他, offset: 1676, content: 阿育王參禮優波毱多, id: KR6r0103_X_005-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周共和五年～周幽王四年, id: KR6r0103_X_005-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 28, content: 三祖商那和修傳法優波毱多, id: KR6r0103_X_005-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 622, content: 阿育王造塔緣起, id: KR6r0103_X_005-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1676, content: 阿育王參禮優波毱多, id: KR6r0103_X_005-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 2216, content: 佛祖綱目卷第五, id: KR6r0103_X_005-juan-end, juan_n: '005', jhead: 佛祖綱目卷第五}
 metadata:
   title: 佛祖綱目
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:8e39352d415714dd7e96440be1277a980561d5f234c6e8d077d9ef79f57a26bb
+hash: sha256:f98ef2bf50fb87a3e1acffbe0c8a72498a521ef798208be890861aaa93a81eaf

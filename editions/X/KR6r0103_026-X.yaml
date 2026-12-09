@@ -8,17 +8,17 @@ body:
   hash: sha256:0afda53d9f55372315c1e7bc4745bf9e2c29704065f35e512f1313405b8a6c7a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十六餘字號, id: KR6r0103_X_026-juan-start, juan_n: '026', jhead: 佛祖綱目卷第二十六餘字號}
-  - {type: 其他, offset: 0, content: 宋文帝元嘉元年～齊武帝永明元年, id: KR6r0103_X_026-mulu-1, level: '1'}
-  - {type: 其他, offset: 80, content: 曇順法師往生淨土, id: KR6r0103_X_026-mulu-2, level: '2'}
-  - {type: 其他, offset: 130, content: 杯渡尊者入寂, id: KR6r0103_X_026-mulu-3, level: '2'}
-  - {type: 其他, offset: 1566, content: 天竺求那䟦摩至金陵, id: KR6r0103_X_026-mulu-4, level: '2'}
-  - {type: 其他, offset: 1917, content: 道生法師至金陵, id: KR6r0103_X_026-mulu-5, level: '2'}
-  - {type: 其他, offset: 2185, content: 道生法師入寂, id: KR6r0103_X_026-mulu-6, level: '2'}
-  - {type: 其他, offset: 2253, content: 道昺法師往生淨土, id: KR6r0103_X_026-mulu-7, level: '2'}
-  - {type: 其他, offset: 2312, content: 僧叡法師往生淨土, id: KR6r0103_X_026-mulu-8, level: '2'}
-  - {type: 其他, offset: 2394, content: 玄高法師入寂, id: KR6r0103_X_026-mulu-9, level: '2'}
-  - {type: 其他, offset: 2741, content: 二十七祖般若多羅傳法菩提達磨, id: KR6r0103_X_026-mulu-10, level: '2'}
-  - {type: 其他, offset: 3324, content: 二十八祖菩提達磨說法南印度, id: KR6r0103_X_026-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 宋文帝元嘉元年～齊武帝永明元年, id: KR6r0103_X_026-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 80, content: 曇順法師往生淨土, id: KR6r0103_X_026-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 130, content: 杯渡尊者入寂, id: KR6r0103_X_026-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1566, content: 天竺求那䟦摩至金陵, id: KR6r0103_X_026-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1917, content: 道生法師至金陵, id: KR6r0103_X_026-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2185, content: 道生法師入寂, id: KR6r0103_X_026-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2253, content: 道昺法師往生淨土, id: KR6r0103_X_026-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2312, content: 僧叡法師往生淨土, id: KR6r0103_X_026-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2394, content: 玄高法師入寂, id: KR6r0103_X_026-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2741, content: 二十七祖般若多羅傳法菩提達磨, id: KR6r0103_X_026-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3324, content: 二十八祖菩提達磨說法南印度, id: KR6r0103_X_026-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4554, content: 佛祖綱目卷第二十六, id: KR6r0103_X_026-juan-end, juan_n: '026', jhead: 佛祖綱目卷第二十六}
 metadata:
   title: 佛祖綱目
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:e16dc065b02dab5eb6c994bde042a6cdd14c35d9a5d70b06ef6ccadddaebaa14
+hash: sha256:f410fee5dc1b89ef91ce2d30274995ea7f26e1a5a8af71691904eceeb169e47c

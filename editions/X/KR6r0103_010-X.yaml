@@ -8,11 +8,11 @@ body:
   hash: sha256:4d29a701ba8d610cd899d6c5527c09bb8bac179718d5adfe1a37e23d507f27ec
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十月字號, id: KR6r0103_X_010-juan-start, juan_n: '010', jhead: 佛祖綱目卷第十月字號}
-  - {type: 其他, offset: 0, content: 周景王八年～周敬王四十一年, id: KR6r0103_X_010-mulu-1, level: '1'}
-  - {type: 其他, offset: 24, content: 八祖佛陀難提傳法伏䭾蜜多, id: KR6r0103_X_010-mulu-2, level: '2'}
-  - {type: 其他, offset: 434, content: 震旦國李耳西入流沙, id: KR6r0103_X_010-mulu-3, level: '2'}
-  - {type: 其他, offset: 583, content: 九祖伏䭾蜜多傳法脇尊者, id: KR6r0103_X_010-mulu-4, level: '2'}
-  - {type: 其他, offset: 792, content: 震旦國孔丘示寂, id: KR6r0103_X_010-mulu-5, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周景王八年～周敬王四十一年, id: KR6r0103_X_010-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 24, content: 八祖佛陀難提傳法伏䭾蜜多, id: KR6r0103_X_010-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 434, content: 震旦國李耳西入流沙, id: KR6r0103_X_010-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 583, content: 九祖伏䭾蜜多傳法脇尊者, id: KR6r0103_X_010-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 792, content: 震旦國孔丘示寂, id: KR6r0103_X_010-mulu-5, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1483, content: 佛祖綱目卷第十, id: KR6r0103_X_010-juan-end, juan_n: '010', jhead: 佛祖綱目卷第十}
 metadata:
   title: 佛祖綱目
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:b543c77966ad28d3ceda7e6cc238674343d2c779b0c755f9a8d940796ee1703e
+hash: sha256:33a5b3a34329c413fd97cb0cb23effbc9f6d1469131ad55fa635eb55568e0c0e

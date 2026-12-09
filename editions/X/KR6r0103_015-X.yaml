@@ -8,8 +8,8 @@ body:
   hash: sha256:74aa01a6ddf6581168afb03e4aadf48bb66e378780e1d35505d251d8686bd6c1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十五列字號, id: KR6r0103_X_015-juan-start, juan_n: '015', jhead: 佛祖綱目卷第十五列字號}
-  - {type: 其他, offset: 0, content: 秦始皇十年～漢文帝二年, id: KR6r0103_X_015-mulu-1, level: '1'}
-  - {type: 其他, offset: 128, content: 十四祖龍樹傳法迦那提婆, id: KR6r0103_X_015-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 秦始皇十年～漢文帝二年, id: KR6r0103_X_015-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 128, content: 十四祖龍樹傳法迦那提婆, id: KR6r0103_X_015-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 718, content: 佛祖綱目卷第十五, id: KR6r0103_X_015-juan-end, juan_n: '015', jhead: 佛祖綱目卷第十五}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:3d1877d8c0273310f80a436b9eec5ee43da62b888693221780912635624955ae
+hash: sha256:6e676d64b89677765fdf4d2292ec5e4fb20e3539ceb90d17bbe6cf8f6f6bdf14

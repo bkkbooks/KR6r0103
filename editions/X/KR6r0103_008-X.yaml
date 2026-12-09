@@ -8,9 +8,9 @@ body:
   hash: sha256:1332c728346a989bec8244847729a2eb0d7c52b6cbea27b83df8cd3bf6b64064
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第八荒字號, id: KR6r0103_X_008-juan-start, juan_n: 008, jhead: 佛祖綱目卷第八荒字號}
-  - {type: 其他, offset: 0, content: 周惠王二十年～周定王九年, id: KR6r0103_X_008-mulu-1, level: '1'}
-  - {type: 其他, offset: 41, content: 六祖彌遮迦傳法婆須蜜, id: KR6r0103_X_008-mulu-2, level: '2'}
-  - {type: 其他, offset: 438, content: 震旦國李耳示生, id: KR6r0103_X_008-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周惠王二十年～周定王九年, id: KR6r0103_X_008-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 41, content: 六祖彌遮迦傳法婆須蜜, id: KR6r0103_X_008-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 438, content: 震旦國李耳示生, id: KR6r0103_X_008-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 579, content: 佛祖綱目卷第八, id: KR6r0103_X_008-juan-end, juan_n: 008, jhead: 佛祖綱目卷第八}
 metadata:
   title: 佛祖綱目
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:45ec5a7ee549d8a38fc832a91314ce1a1fa003d69544446b38029bd068d86803
+hash: sha256:4ac34d8ecc779f93cb6a893bf52a6522186e7e66b36bc7e45dcb2400579e7305

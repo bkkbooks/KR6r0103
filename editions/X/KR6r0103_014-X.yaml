@@ -8,8 +8,8 @@ body:
   hash: sha256:cd9c0208bac1530b2a029cb15897c3fee6bc0057a6a8c0836c16d3501a3817c8
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十四宿字號, id: KR6r0103_X_014-juan-start, juan_n: '014', jhead: 佛祖綱目卷第十四宿字號}
-  - {type: 其他, offset: 0, content: 周赧王十八年～秦始皇九年, id: KR6r0103_X_014-mulu-1, level: '1'}
-  - {type: 其他, offset: 62, content: 十三祖迦毗摩羅傳法龍樹, id: KR6r0103_X_014-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周赧王十八年～秦始皇九年, id: KR6r0103_X_014-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 62, content: 十三祖迦毗摩羅傳法龍樹, id: KR6r0103_X_014-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1077, content: 佛祖綱目卷第十四, id: KR6r0103_X_014-juan-end, juan_n: '014', jhead: 佛祖綱目卷第十四}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:a932bd90f04041c8b4e796fe5646a22cc7da0ce1c56fc93a9f398e0e4c190233
+hash: sha256:17949781da53cbb9913c89e285751dd0da889d9a30f60993a89d0bdb0462f15d

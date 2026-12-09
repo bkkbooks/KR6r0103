@@ -8,36 +8,36 @@ body:
   hash: sha256:1f04cb978817a6ecccc607dadc838a590763bbf65685d0d8442acc9ee0107082
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第三十呂字號, id: KR6r0103_X_030-juan-start, juan_n: '030', jhead: 佛祖綱目卷第三十呂字號}
-  - {type: 其他, offset: 0, content: 唐高宗麟德元年～唐玄宗開元十一年, id: KR6r0103_X_030-mulu-1, level: '1'}
-  - {type: 其他, offset: 216, content: 慧安禪師隱終南山, id: KR6r0103_X_030-mulu-2, level: '2'}
-  - {type: 其他, offset: 490, content: 道宣律師入寂, id: KR6r0103_X_030-mulu-3, level: '2'}
-  - {type: 其他, offset: 616, content: 僧伽大士示現泗州, id: KR6r0103_X_030-mulu-4, level: '2'}
-  - {type: 其他, offset: 722, content: 萬回示現王宮, id: KR6r0103_X_030-mulu-5, level: '2'}
-  - {type: 其他, offset: 909, content: 台宗智威住軒轅, id: KR6r0103_X_030-mulu-6, level: '2'}
-  - {type: 其他, offset: 1010, content: 五祖弘忍示寂, id: KR6r0103_X_030-mulu-7, level: '2'}
-  - {type: 其他, offset: 1054, content: 六祖惠能示出世, id: KR6r0103_X_030-mulu-8, level: '2'}
-  - {type: 其他, offset: 1879, content: 六祖惠能開法曹溪, id: KR6r0103_X_030-mulu-9, level: '2'}
-  - {type: 其他, offset: 1959, content: 智巖禪師入寂, id: KR6r0103_X_030-mulu-10, level: '2'}
-  - {type: 其他, offset: 2035, content: 法華智威入寂, id: KR6r0103_X_030-mulu-11, level: '2'}
-  - {type: 其他, offset: 2147, content: 慧安禪師傳法元珪, id: KR6r0103_X_030-mulu-12, level: '2'}
-  - {type: 其他, offset: 2372, content: 智隍參六祖惠能, id: KR6r0103_X_030-mulu-13, level: '2'}
-  - {type: 其他, offset: 3147, content: 慧方禪師歸茅山, id: KR6r0103_X_030-mulu-14, level: '2'}
-  - {type: 其他, offset: 3243, content: 懷讓禪師示出家, id: KR6r0103_X_030-mulu-15, level: '2'}
-  - {type: 其他, offset: 3399, content: 仁儉禪師說法王宮, id: KR6r0103_X_030-mulu-16, level: '2'}
-  - {type: 其他, offset: 3597, content: 實义難提譯大華嚴經, id: KR6r0103_X_030-mulu-17, level: '2'}
-  - {type: 其他, offset: 4037, content: 六祖惠能傳法懷讓, id: KR6r0103_X_030-mulu-18, level: '2'}
-  - {type: 其他, offset: 4205, content: 賢首法藏講新華嚴經, id: KR6r0103_X_030-mulu-19, level: '2'}
-  - {type: 其他, offset: 4572, content: 牛頭山法持禪師入寂, id: KR6r0103_X_030-mulu-20, level: '2'}
-  - {type: 其他, offset: 4645, content: 六祖惠能說法, id: KR6r0103_X_030-mulu-21, level: '2'}
-  - {type: 其他, offset: 4949, content: 神秀禪師入寂, id: KR6r0103_X_030-mulu-22, level: '2'}
-  - {type: 其他, offset: 5498, content: 元珪禪師為嵩神說法, id: KR6r0103_X_030-mulu-23, level: '2'}
-  - {type: 其他, offset: 7241, content: 懷讓禪師開法南嶽, id: KR6r0103_X_030-mulu-24, level: '2'}
-  - {type: 其他, offset: 7270, content: 六祖惠能示寂, id: KR6r0103_X_030-mulu-25, level: '2'}
-  - {type: 其他, offset: 7908, content: 懷讓禪師傳法馬節道一, id: KR6r0103_X_030-mulu-26, level: '2'}
-  - {type: 其他, offset: 10526, content: 嵩嶽元珪禪師入寂, id: KR6r0103_X_030-mulu-27, level: '2'}
-  - {type: 其他, offset: 10578, content: 慧忠禪師住南陽白崖山, id: KR6r0103_X_030-mulu-28, level: '2'}
-  - {type: 其他, offset: 10708, content: 法欽參玄素禪師, id: KR6r0103_X_030-mulu-29, level: '2'}
-  - {type: 其他, offset: 10950, content: 馬祖道一闡化江西, id: KR6r0103_X_030-mulu-30, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 唐高宗麟德元年～唐玄宗開元十一年, id: KR6r0103_X_030-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 216, content: 慧安禪師隱終南山, id: KR6r0103_X_030-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 490, content: 道宣律師入寂, id: KR6r0103_X_030-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 616, content: 僧伽大士示現泗州, id: KR6r0103_X_030-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 722, content: 萬回示現王宮, id: KR6r0103_X_030-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 909, content: 台宗智威住軒轅, id: KR6r0103_X_030-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1010, content: 五祖弘忍示寂, id: KR6r0103_X_030-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1054, content: 六祖惠能示出世, id: KR6r0103_X_030-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1879, content: 六祖惠能開法曹溪, id: KR6r0103_X_030-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1959, content: 智巖禪師入寂, id: KR6r0103_X_030-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2035, content: 法華智威入寂, id: KR6r0103_X_030-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2147, content: 慧安禪師傳法元珪, id: KR6r0103_X_030-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2372, content: 智隍參六祖惠能, id: KR6r0103_X_030-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3147, content: 慧方禪師歸茅山, id: KR6r0103_X_030-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3243, content: 懷讓禪師示出家, id: KR6r0103_X_030-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3399, content: 仁儉禪師說法王宮, id: KR6r0103_X_030-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3597, content: 實义難提譯大華嚴經, id: KR6r0103_X_030-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4037, content: 六祖惠能傳法懷讓, id: KR6r0103_X_030-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4205, content: 賢首法藏講新華嚴經, id: KR6r0103_X_030-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4572, content: 牛頭山法持禪師入寂, id: KR6r0103_X_030-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4645, content: 六祖惠能說法, id: KR6r0103_X_030-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4949, content: 神秀禪師入寂, id: KR6r0103_X_030-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5498, content: 元珪禪師為嵩神說法, id: KR6r0103_X_030-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7241, content: 懷讓禪師開法南嶽, id: KR6r0103_X_030-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7270, content: 六祖惠能示寂, id: KR6r0103_X_030-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7908, content: 懷讓禪師傳法馬節道一, id: KR6r0103_X_030-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10526, content: 嵩嶽元珪禪師入寂, id: KR6r0103_X_030-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10578, content: 慧忠禪師住南陽白崖山, id: KR6r0103_X_030-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10708, content: 法欽參玄素禪師, id: KR6r0103_X_030-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10950, content: 馬祖道一闡化江西, id: KR6r0103_X_030-mulu-30, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11060, content: 佛祖綱目卷第三十, id: KR6r0103_X_030-juan-end, juan_n: '030', jhead: 佛祖綱目卷第三十}
 metadata:
   title: 佛祖綱目
@@ -47,4 +47,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:1ba98a5766cee73f381b5ebdbeb9e56da0dec230bd8fe60f9dc838a82b2d821b
+hash: sha256:1f60705181b0cf1de80ad9c5302979c6b1aa42575711de761fdd544bd7c8c55e

@@ -8,9 +8,9 @@ body:
   hash: sha256:3a9b5432708760aab7f725f2e11b0bb825132021d6df2046572e0de4eeebbf20
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十七寒字號, id: KR6r0103_X_017-juan-start, juan_n: '017', jhead: 佛祖綱目卷第十七寒字號}
-  - {type: 其他, offset: 0, content: 漢武帝元狩六年～漢宣帝神爵四年, id: KR6r0103_X_017-mulu-1, level: '1'}
-  - {type: 其他, offset: 108, content: 十六祖羅睺羅多傳法僧伽難提, id: KR6r0103_X_017-mulu-2, level: '2'}
-  - {type: 其他, offset: 862, content: 十七祖僧伽難提傳法伽耶舍多, id: KR6r0103_X_017-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢武帝元狩六年～漢宣帝神爵四年, id: KR6r0103_X_017-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 108, content: 十六祖羅睺羅多傳法僧伽難提, id: KR6r0103_X_017-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 862, content: 十七祖僧伽難提傳法伽耶舍多, id: KR6r0103_X_017-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1434, content: 佛祖綱目卷第十七, id: KR6r0103_X_017-juan-end, juan_n: '017', jhead: 佛祖綱目卷第十七}
 metadata:
   title: 佛祖綱目
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:c0826d282256ae996cd80aa144df52ecf4c31fec954338b76b9749645aada4c1
+hash: sha256:d26cf33d46a2527eb4c3b051edc70c04a276aebef724bb9b888c4983b81e53aa

@@ -8,10 +8,10 @@ body:
   hash: sha256:09d7da24619a8d721b2bec0e8d6d164939bacb554a1d355e7f118fcf2199c98b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十三冬字號, id: KR6r0103_X_023-juan-start, juan_n: '023', jhead: 佛祖綱目卷第二十三冬字號}
-  - {type: 其他, offset: 0, content: 漢後主延熈七年。魏正始五年。吳赤烏七年～晉惠帝大安二年, id: KR6r0103_X_023-mulu-1, level: '1'}
-  - {type: 其他, offset: 216, content: 二十四祖師子比丘傳法婆舍斯多, id: KR6r0103_X_023-mulu-2, level: '2'}
-  - {type: 其他, offset: 920, content: 二十四祖師子尊者示寂, id: KR6r0103_X_023-mulu-3, level: '2'}
-  - {type: 其他, offset: 1164, content: 三藏僧會諫毀佛寺, id: KR6r0103_X_023-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢後主延熈七年。魏正始五年。吳赤烏七年～晉惠帝大安二年, id: KR6r0103_X_023-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 216, content: 二十四祖師子比丘傳法婆舍斯多, id: KR6r0103_X_023-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 920, content: 二十四祖師子尊者示寂, id: KR6r0103_X_023-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1164, content: 三藏僧會諫毀佛寺, id: KR6r0103_X_023-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1507, content: 佛祖綱目卷第二十三, id: KR6r0103_X_023-juan-end, juan_n: '023', jhead: 佛祖綱目卷第二十三}
 metadata:
   title: 佛祖綱目
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:fe83ee0ae5b7d8f11889c725ab22e1996d61b3c3e5028cd8d46345e3770845d9
+hash: sha256:7637cabfdaeafb5cea4759cd6ed513c14e6bfc18e6b758bc0e4561dfdba5cea4

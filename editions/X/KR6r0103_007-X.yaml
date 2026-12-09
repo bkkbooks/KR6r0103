@@ -8,8 +8,8 @@ body:
   hash: sha256:f2759b842ef12786a0995d85511a9f6e2716f1c3b97d82282a27e5abf9e5482d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第七洪字號, id: KR6r0103_X_007-juan-start, juan_n: '007', jhead: 佛祖綱目卷第七洪字號}
-  - {type: 其他, offset: 0, content: 周桓王三年～周惠王十九年, id: KR6r0103_X_007-mulu-1, level: '1'}
-  - {type: 其他, offset: 83, content: 五祖提多迦傳法彌遮迦, id: KR6r0103_X_007-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周桓王三年～周惠王十九年, id: KR6r0103_X_007-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 83, content: 五祖提多迦傳法彌遮迦, id: KR6r0103_X_007-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 543, content: 佛祖綱目卷第七, id: KR6r0103_X_007-juan-end, juan_n: '007', jhead: 佛祖綱目卷第七}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:0576eecfc6f8c452138362397cbe5a4a013e6c4c246d1fce440b54ab82a24b18
+hash: sha256:fce49a05939c54bb78d58f0fbfbf07d338730a995fdb856cbf4ddcbeeef39c94

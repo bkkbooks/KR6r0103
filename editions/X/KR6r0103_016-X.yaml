@@ -8,8 +8,8 @@ body:
   hash: sha256:454aa19cb5348ec11785dc48913f902f99a978fdf074ff19d1727e73e9ff47fe
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十六張字號, id: KR6r0103_X_016-juan-start, juan_n: '016', jhead: 佛祖綱目卷第十六張字號}
-  - {type: 其他, offset: 0, content: 漢文帝三年～漢武帝元狩五年, id: KR6r0103_X_016-mulu-1, level: '1'}
-  - {type: 其他, offset: 55, content: 十五祖迦那提婆傳法羅睺羅多, id: KR6r0103_X_016-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢文帝三年～漢武帝元狩五年, id: KR6r0103_X_016-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 55, content: 十五祖迦那提婆傳法羅睺羅多, id: KR6r0103_X_016-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1008, content: 佛祖綱目卷第十六, id: KR6r0103_X_016-juan-end, juan_n: '016', jhead: 佛祖綱目卷第十六}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:8c56e09f0036d734e6e93ac9d4b0b2def353c2e21449a28750992be19aa2979d
+hash: sha256:7546b5d544ce0959b49d0ae972dbb0b84e36564df3af14d2030ae75d623c50b8

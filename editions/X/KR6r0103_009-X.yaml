@@ -8,9 +8,9 @@ body:
   hash: sha256:1317f9004d0fd7c6b96f23155ea3504b76c720d6e31f0e5bd0c3fccbc7b48bfe
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第九日字號, id: KR6r0103_X_009-juan-start, juan_n: 009, jhead: 佛祖綱目卷第九日字號}
-  - {type: 其他, offset: 0, content: 周定王十年～周景王七年, id: KR6r0103_X_009-mulu-1, level: '1'}
-  - {type: 其他, offset: 34, content: 七祖婆須蜜傳法佛陀難提, id: KR6r0103_X_009-mulu-2, level: '2'}
-  - {type: 其他, offset: 338, content: 震旦國孔丘示生, id: KR6r0103_X_009-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周定王十年～周景王七年, id: KR6r0103_X_009-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 34, content: 七祖婆須蜜傳法佛陀難提, id: KR6r0103_X_009-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 338, content: 震旦國孔丘示生, id: KR6r0103_X_009-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 558, content: 佛祖綱目卷第九, id: KR6r0103_X_009-juan-end, juan_n: 009, jhead: 佛祖綱目卷第九}
 metadata:
   title: 佛祖綱目
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:37d12825e54aa9b3f25740bd8aa85d707f6beef45773f55dfbcd80943f96c5bf
+hash: sha256:a5a9950fab63191dbdd72f9b4808fb5ab7329d85d6b204a63f60aa99107ed6ef

@@ -8,8 +8,8 @@ body:
   hash: sha256:b2e0d27dcfa8f3e0635bfdfe022e38a32539267298cac80572b8fb8f36e40bf5
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十九暑字號, id: KR6r0103_X_019-juan-start, juan_n: 019, jhead: 佛祖綱目卷第十九暑字號}
-  - {type: 其他, offset: 0, content: 漢平帝元始四年～東漢明帝永平六年, id: KR6r0103_X_019-mulu-1, level: '1'}
-  - {type: 其他, offset: 87, content: 十九祖鳩摩羅多傳法闍夜多, id: KR6r0103_X_019-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢平帝元始四年～東漢明帝永平六年, id: KR6r0103_X_019-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 87, content: 十九祖鳩摩羅多傳法闍夜多, id: KR6r0103_X_019-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1079, content: 佛祖綱目卷第十九, id: KR6r0103_X_019-juan-end, juan_n: 019, jhead: 佛祖綱目卷第十九}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:b462c18ca4bafa9687a10fa088e2bab550d83230d694e7a63402642566a4a03b
+hash: sha256:5a99aadb5e0d644de1dc20ba784e3d66acfa11667796da7e301f8a40ae23b7fe

@@ -8,8 +8,8 @@ body:
   hash: sha256:977b795413ce480e848b45164c58f23fa8b07ce9f2591416a95df5590054729c
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十八來字號, id: KR6r0103_X_018-juan-start, juan_n: 018, jhead: 佛祖綱目卷第十八來字號}
-  - {type: 其他, offset: 0, content: 漢宣帝五鳳元年～漢平帝元始三年, id: KR6r0103_X_018-mulu-1, level: '1'}
-  - {type: 其他, offset: 201, content: 十八祖伽耶舍多傳法鳩摩羅多, id: KR6r0103_X_018-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢宣帝五鳳元年～漢平帝元始三年, id: KR6r0103_X_018-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 201, content: 十八祖伽耶舍多傳法鳩摩羅多, id: KR6r0103_X_018-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 531, content: 佛祖綱目卷第十八, id: KR6r0103_X_018-juan-end, juan_n: 018, jhead: 佛祖綱目卷第十八}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:05f2fea80870b72506f6dd4d41b4047f97c238771cf2ee932234506e8a217c4e
+hash: sha256:b81f68ad0c62ae5dbe10dee555348437fe82d99332119c88056c84da0d8de795

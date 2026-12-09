@@ -8,10 +8,10 @@ body:
   hash: sha256:e6086ee7c769f7690d74f0830854c1da995fada207656b66386f2daa7da85ce2
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十往字號, id: KR6r0103_X_020-juan-start, juan_n: '020', jhead: 佛祖綱目卷第二十往字號}
-  - {type: 其他, offset: 0, content: 漢明帝永平七年～漢安帝延光二年, id: KR6r0103_X_020-mulu-1, level: '1'}
-  - {type: 其他, offset: 100, content: 天竺沙門攝摩騰竺法蘭至洛陽, id: KR6r0103_X_020-mulu-2, level: '2'}
-  - {type: 其他, offset: 707, content: 二十祖闍夜多傳法婆修盤頭, id: KR6r0103_X_020-mulu-3, level: '2'}
-  - {type: 其他, offset: 1261, content: 二十一祖婆修盤頭傳法摩拏羅, id: KR6r0103_X_020-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢明帝永平七年～漢安帝延光二年, id: KR6r0103_X_020-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 100, content: 天竺沙門攝摩騰竺法蘭至洛陽, id: KR6r0103_X_020-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 707, content: 二十祖闍夜多傳法婆修盤頭, id: KR6r0103_X_020-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1261, content: 二十一祖婆修盤頭傳法摩拏羅, id: KR6r0103_X_020-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1855, content: 佛祖綱目卷第二十, id: KR6r0103_X_020-juan-end, juan_n: '020', jhead: 佛祖綱目卷第二十}
 metadata:
   title: 佛祖綱目
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:a01bca7fab5eb3c6d0367cec7f26e2c92eae430fbeee52b806afcaac44f1a92b
+hash: sha256:df5348dd58990f77359889a54bbeeeb9595b19b8e7f1c2a3d51ed489523e848a

@@ -8,13 +8,13 @@ body:
   hash: sha256:e17771e6bc7e74c7ecdbbff7479ae83d2fba2a8375444b128d77d17dc800e4fd
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第三玄字號, id: KR6r0103_X_003-juan-start, juan_n: '003', jhead: 佛祖綱目卷第三玄字號}
-  - {type: 其他, offset: 0, content: 周穆王四十五年～周孝王十二年, id: KR6r0103_X_003-mulu-1, level: '1'}
-  - {type: 其他, offset: 91, content: 釋迦牟尼佛傳法大迦葉, id: KR6r0103_X_003-mulu-2, level: '2'}
-  - {type: 其他, offset: 281, content: 釋迦牟尼佛示現涅槃, id: KR6r0103_X_003-mulu-3, level: '2'}
-  - {type: 其他, offset: 1037, content: 阿難尊者結集三藏, id: KR6r0103_X_003-mulu-4, level: '2'}
-  - {type: 其他, offset: 1423, content: 釋迦牟尼佛機緣, id: KR6r0103_X_003-mulu-5, level: '2'}
-  - {type: 其他, offset: 4170, content: 諸菩薩羅漢機緣, id: KR6r0103_X_003-mulu-6, level: '2'}
-  - {type: 其他, offset: 5509, content: 初祖大迦葉傳法阿難, id: KR6r0103_X_003-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周穆王四十五年～周孝王十二年, id: KR6r0103_X_003-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 91, content: 釋迦牟尼佛傳法大迦葉, id: KR6r0103_X_003-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 281, content: 釋迦牟尼佛示現涅槃, id: KR6r0103_X_003-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1037, content: 阿難尊者結集三藏, id: KR6r0103_X_003-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1423, content: 釋迦牟尼佛機緣, id: KR6r0103_X_003-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4170, content: 諸菩薩羅漢機緣, id: KR6r0103_X_003-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5509, content: 初祖大迦葉傳法阿難, id: KR6r0103_X_003-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6049, content: 佛祖綱目卷第三, id: KR6r0103_X_003-juan-end, juan_n: '003', jhead: 佛祖綱目卷第三}
 metadata:
   title: 佛祖綱目
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:76bf99f4ff9324665d2a71032cd4d4fd1dea32b884800d364172777a8026b88b
+hash: sha256:d16ea2cb6efba19e43f4faa24cd5bee47f56a6f20e2ac658bee3c77927715431

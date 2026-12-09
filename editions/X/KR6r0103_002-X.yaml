@@ -8,10 +8,10 @@ body:
   hash: sha256:dc66e198bfb1b117ee733165003bf658f6a640ea5db1a3782344b4f194de3183
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二地字號, id: KR6r0103_X_002-juan-start, juan_n: '002', jhead: 佛祖綱目卷第二地字號}
-  - {type: 其他, offset: 0, content: 周昭王三十六年～周穆王四十四年, id: KR6r0103_X_002-mulu-1, level: '1'}
-  - {type: 其他, offset: 27, content: 釋迦牟尼佛示現出家, id: KR6r0103_X_002-mulu-2, level: '2'}
-  - {type: 其他, offset: 1210, content: 釋迦牟尼佛示現成道, id: KR6r0103_X_002-mulu-3, level: '2'}
-  - {type: 其他, offset: 1494, content: 釋迦牟尼佛示現說法, id: KR6r0103_X_002-mulu-4, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周昭王三十六年～周穆王四十四年, id: KR6r0103_X_002-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 27, content: 釋迦牟尼佛示現出家, id: KR6r0103_X_002-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1210, content: 釋迦牟尼佛示現成道, id: KR6r0103_X_002-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1494, content: 釋迦牟尼佛示現說法, id: KR6r0103_X_002-mulu-4, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 4228, content: 佛祖綱目卷第二, id: KR6r0103_X_002-juan-end, juan_n: '002', jhead: 佛祖綱目卷第二}
 metadata:
   title: 佛祖綱目
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:5a8fcd0fcfc22ebd597a0a9ff058f1b28f709f9b4ef3b6ef9187e7714f7ecb8f
+hash: sha256:fd2b48b5143e205196976614c01b79ef1ae806d8c5fb3a22793f35452cb0b707

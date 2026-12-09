@@ -8,26 +8,26 @@ body:
   hash: sha256:fbda961589bf21073bf495fc83d69892eaf75559df2622b2617345bc65d2aae1
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十八歲字號, id: KR6r0103_X_028-juan-start, juan_n: 028, jhead: 佛祖綱目卷第二十八歲字號}
-  - {type: 其他, offset: 0, content: 梁武帝大同十年～隋文帝仁壽三年, id: KR6r0103_X_028-mulu-1, level: '1'}
-  - {type: 其他, offset: 190, content: 傅大士設大法會, id: KR6r0103_X_028-mulu-2, level: '2'}
-  - {type: 其他, offset: 953, content: 慧聞大師發明心觀, id: KR6r0103_X_028-mulu-3, level: '2'}
-  - {type: 其他, offset: 989, content: 傅大士供養三寶, id: KR6r0103_X_028-mulu-4, level: '2'}
-  - {type: 其他, offset: 1038, content: 慧思參慧聞大師, id: KR6r0103_X_028-mulu-5, level: '2'}
-  - {type: 其他, offset: 1481, content: 智覬參慧思大師, id: KR6r0103_X_028-mulu-6, level: '2'}
-  - {type: 其他, offset: 1746, content: 二祖慧可傳法僧璨, id: KR6r0103_X_028-mulu-7, level: '2'}
-  - {type: 其他, offset: 2603, content: 慧思大師住南嶽, id: KR6r0103_X_028-mulu-8, level: '2'}
-  - {type: 其他, offset: 3070, content: 善慧傅大士示寂, id: KR6r0103_X_028-mulu-9, level: '2'}
-  - {type: 其他, offset: 3443, content: 三祖僧璨隱皖公山, id: KR6r0103_X_028-mulu-10, level: '2'}
-  - {type: 其他, offset: 3511, content: 靜藹法師隱太乙山, id: KR6r0103_X_028-mulu-11, level: '2'}
-  - {type: 其他, offset: 3735, content: 智覬大師隱天台山, id: KR6r0103_X_028-mulu-12, level: '2'}
-  - {type: 其他, offset: 4002, content: 慧思大師入寂, id: KR6r0103_X_028-mulu-13, level: '2'}
-  - {type: 其他, offset: 4168, content: 開皇元年復興佛教, id: KR6r0103_X_028-mulu-14, level: '2'}
-  - {type: 其他, offset: 4492, content: 灌頂參智覬大師, id: KR6r0103_X_028-mulu-15, level: '2'}
-  - {type: 其他, offset: 4577, content: 道信參三祖僧璨, id: KR6r0103_X_028-mulu-16, level: '2'}
-  - {type: 其他, offset: 4696, content: 二祖慧可示寂, id: KR6r0103_X_028-mulu-17, level: '2'}
-  - {type: 其他, offset: 4876, content: 智覬大師說法玉泉, id: KR6r0103_X_028-mulu-18, level: '2'}
-  - {type: 其他, offset: 5141, content: 智顗大師示寂, id: KR6r0103_X_028-mulu-19, level: '2'}
-  - {type: 其他, offset: 5347, content: 三祖僧璨傳法道信, id: KR6r0103_X_028-mulu-20, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 梁武帝大同十年～隋文帝仁壽三年, id: KR6r0103_X_028-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 190, content: 傅大士設大法會, id: KR6r0103_X_028-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 953, content: 慧聞大師發明心觀, id: KR6r0103_X_028-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 989, content: 傅大士供養三寶, id: KR6r0103_X_028-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1038, content: 慧思參慧聞大師, id: KR6r0103_X_028-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1481, content: 智覬參慧思大師, id: KR6r0103_X_028-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1746, content: 二祖慧可傳法僧璨, id: KR6r0103_X_028-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2603, content: 慧思大師住南嶽, id: KR6r0103_X_028-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3070, content: 善慧傅大士示寂, id: KR6r0103_X_028-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3443, content: 三祖僧璨隱皖公山, id: KR6r0103_X_028-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3511, content: 靜藹法師隱太乙山, id: KR6r0103_X_028-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3735, content: 智覬大師隱天台山, id: KR6r0103_X_028-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4002, content: 慧思大師入寂, id: KR6r0103_X_028-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4168, content: 開皇元年復興佛教, id: KR6r0103_X_028-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4492, content: 灌頂參智覬大師, id: KR6r0103_X_028-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4577, content: 道信參三祖僧璨, id: KR6r0103_X_028-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4696, content: 二祖慧可示寂, id: KR6r0103_X_028-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4876, content: 智覬大師說法玉泉, id: KR6r0103_X_028-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5141, content: 智顗大師示寂, id: KR6r0103_X_028-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5347, content: 三祖僧璨傳法道信, id: KR6r0103_X_028-mulu-20, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5495, content: 佛祖綱目卷第二十八, id: KR6r0103_X_028-juan-end, juan_n: 028, jhead: 佛祖綱目卷第二十八}
 metadata:
   title: 佛祖綱目
@@ -37,4 +37,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:7f3de1613b2ae53216d3f9ce805280683b7428f40ed2c89446f0fa274e0eae49
+hash: sha256:a46b06bcca1dbd7d74f8dfa6144f7f3d958e4b09747256dbb88fb0259a100443

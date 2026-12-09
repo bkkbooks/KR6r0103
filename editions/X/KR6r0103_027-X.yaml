@@ -8,22 +8,22 @@ body:
   hash: sha256:f51ae07a94a17c061f7333d35ce669f2cbe86edef73028047e8ee43163020734
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十七成字號, id: KR6r0103_X_027-juan-start, juan_n: '027', jhead: 佛祖綱目卷第二十七成字號}
-  - {type: 其他, offset: 0, content: 齊武帝永明二年～梁武帝大同九年, id: KR6r0103_X_027-mulu-1, level: '1'}
-  - {type: 其他, offset: 74, content: 寶誌大士說法王宮, id: KR6r0103_X_027-mulu-2, level: '2'}
-  - {type: 其他, offset: 610, content: 寶誌大士示寂, id: KR6r0103_X_027-mulu-3, level: '2'}
-  - {type: 其他, offset: 1597, content: 慧約法師說戒王宮, id: KR6r0103_X_027-mulu-4, level: '2'}
-  - {type: 其他, offset: 1733, content: 傅大士隱居雙林, id: KR6r0103_X_027-mulu-5, level: '2'}
-  - {type: 其他, offset: 1957, content: 二十八祖菩提達磨至震旦國, id: KR6r0103_X_027-mulu-6, level: '2'}
-  - {type: 其他, offset: 3093, content: 菩提達磨至金陵, id: KR6r0103_X_027-mulu-7, level: '2'}
-  - {type: 其他, offset: 3236, content: 千歲寶掌和尚參菩提達磨, id: KR6r0103_X_027-mulu-8, level: '2'}
-  - {type: 其他, offset: 3402, content: 初祖菩提達磨至少林, id: KR6r0103_X_027-mulu-9, level: '2'}
-  - {type: 其他, offset: 3463, content: 初祖菩提達磨傳法慧可, id: KR6r0103_X_027-mulu-10, level: '2'}
-  - {type: 其他, offset: 3902, content: 傅大士設大會, id: KR6r0103_X_027-mulu-11, level: '2'}
-  - {type: 其他, offset: 4000, content: 初祖菩提達磨示寂, id: KR6r0103_X_027-mulu-12, level: '2'}
-  - {type: 其他, offset: 5007, content: 梁武帝問道傅大士, id: KR6r0103_X_027-mulu-13, level: '2'}
-  - {type: 其他, offset: 5093, content: 梁慧約法師入寂, id: KR6r0103_X_027-mulu-14, level: '2'}
-  - {type: 其他, offset: 5199, content: 傅大士說法王宮, id: KR6r0103_X_027-mulu-15, level: '2'}
-  - {type: 其他, offset: 5388, content: 曇鸞法師往生淨土, id: KR6r0103_X_027-mulu-16, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 齊武帝永明二年～梁武帝大同九年, id: KR6r0103_X_027-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 74, content: 寶誌大士說法王宮, id: KR6r0103_X_027-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 610, content: 寶誌大士示寂, id: KR6r0103_X_027-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1597, content: 慧約法師說戒王宮, id: KR6r0103_X_027-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1733, content: 傅大士隱居雙林, id: KR6r0103_X_027-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1957, content: 二十八祖菩提達磨至震旦國, id: KR6r0103_X_027-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3093, content: 菩提達磨至金陵, id: KR6r0103_X_027-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3236, content: 千歲寶掌和尚參菩提達磨, id: KR6r0103_X_027-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3402, content: 初祖菩提達磨至少林, id: KR6r0103_X_027-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3463, content: 初祖菩提達磨傳法慧可, id: KR6r0103_X_027-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3902, content: 傅大士設大會, id: KR6r0103_X_027-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4000, content: 初祖菩提達磨示寂, id: KR6r0103_X_027-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5007, content: 梁武帝問道傅大士, id: KR6r0103_X_027-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5093, content: 梁慧約法師入寂, id: KR6r0103_X_027-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5199, content: 傅大士說法王宮, id: KR6r0103_X_027-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5388, content: 曇鸞法師往生淨土, id: KR6r0103_X_027-mulu-16, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5535, content: 佛祖綱目卷第二十七, id: KR6r0103_X_027-juan-end, juan_n: '027', jhead: 佛祖綱目卷第二十七}
 metadata:
   title: 佛祖綱目
@@ -33,4 +33,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:41c2c6e1809a7db9fa255a905e079c73721ad46e0b4b86cebb0ae0f27bbfd31e
+hash: sha256:252b3b9684fba85a39092b2dfa7664052545dc311a99c35394bc4b0d97b59a54

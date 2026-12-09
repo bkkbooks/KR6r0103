@@ -8,9 +8,9 @@ body:
   hash: sha256:b9618ff318e6de8e2bc2b4ed681d1e810d9038dfd1fd50977a48791b7e2b4eb4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十二收字號, id: KR6r0103_X_022-juan-start, juan_n: '022', jhead: 佛祖綱目卷第二十二收字號}
-  - {type: 其他, offset: 0, content: 漢靈帝中平元年～漢後主延熈六年。魏正始四年。吳赤烏六年, id: KR6r0103_X_022-mulu-1, level: '1'}
-  - {type: 其他, offset: 306, content: 二十三祖鶴勒那傳法師子比丘, id: KR6r0103_X_022-mulu-2, level: '2'}
-  - {type: 其他, offset: 955, content: 三藏康僧會行化至吳, id: KR6r0103_X_022-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢靈帝中平元年～漢後主延熈六年。魏正始四年。吳赤烏六年, id: KR6r0103_X_022-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 306, content: 二十三祖鶴勒那傳法師子比丘, id: KR6r0103_X_022-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 955, content: 三藏康僧會行化至吳, id: KR6r0103_X_022-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1385, content: 佛祖綱目卷第二十二, id: KR6r0103_X_022-juan-end, juan_n: '022', jhead: 佛祖綱目卷第二十二}
 metadata:
   title: 佛祖綱目
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:3cece4326fc910ffd66f8773b0043fd4d0c3caaf57f77780de21b53438491b4f
+hash: sha256:10f77fc6979f66cbd9900ccd6e29b1f15942a55d9503ab674c9fae46297be30b

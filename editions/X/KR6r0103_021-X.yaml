@@ -8,8 +8,8 @@ body:
   hash: sha256:51dc4b4c230a3aa9ebda4512feae92715b157e6a6463fc88fa9c2a487bebc377
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十一秋字號, id: KR6r0103_X_021-juan-start, juan_n: '021', jhead: 佛祖綱目卷第二十一秋字號}
-  - {type: 其他, offset: 0, content: 漢安帝延光三年～漢靈帝光和六年, id: KR6r0103_X_021-mulu-1, level: '1'}
-  - {type: 其他, offset: 317, content: 二十二祖摩拏羅傳法鶴勒那, id: KR6r0103_X_021-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 漢安帝延光三年～漢靈帝光和六年, id: KR6r0103_X_021-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 317, content: 二十二祖摩拏羅傳法鶴勒那, id: KR6r0103_X_021-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 1068, content: 佛祖綱目卷第二十一, id: KR6r0103_X_021-juan-end, juan_n: '021', jhead: 佛祖綱目卷第二十一}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:ea57f33c70ed740c20b85dffff2c0f727a8a72cec7dd3623c47114eb69577012
+hash: sha256:43583d13090bc371abc1064444c5faaa6810435348a229a1a90a9207ed8d7afd

@@ -8,23 +8,23 @@ body:
   hash: sha256:25fb7bc14ecdeec43ee48ed097497a5ca2611bfe83c9e518b8c3acfba21c2c0b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十五閏字號, id: KR6r0103_X_025-juan-start, juan_n: '025', jhead: 佛祖綱目卷第二十五閏字號}
-  - {type: 其他, offset: 0, content: 晉哀帝興寧二年～宋文帝景平元年, id: KR6r0103_X_025-mulu-1, level: '1'}
-  - {type: 其他, offset: 116, content: 支遁法師隱居剡山, id: KR6r0103_X_025-mulu-2, level: '2'}
-  - {type: 其他, offset: 341, content: 道安法師至長安, id: KR6r0103_X_025-mulu-3, level: '2'}
-  - {type: 其他, offset: 500, content: 慧遠法師住廬山, id: KR6r0103_X_025-mulu-4, level: '2'}
-  - {type: 其他, offset: 846, content: 二十六祖不如蜜多傳法般若多羅, id: KR6r0103_X_025-mulu-5, level: '2'}
-  - {type: 其他, offset: 1459, content: 道安法師入寂, id: KR6r0103_X_025-mulu-6, level: '2'}
-  - {type: 其他, offset: 1661, content: 慧遠法師結蓮社, id: KR6r0103_X_025-mulu-7, level: '2'}
-  - {type: 其他, offset: 2265, content: 鳩摩羅什法師至長安, id: KR6r0103_X_025-mulu-8, level: '2'}
-  - {type: 其他, offset: 2714, content: 慧遠法師著法性等論, id: KR6r0103_X_025-mulu-9, level: '2'}
-  - {type: 其他, offset: 2980, content: 天竺佛䭾䟦陀至關中, id: KR6r0103_X_025-mulu-10, level: '2'}
-  - {type: 其他, offset: 3307, content: 天竺佛陀耶舍至關中, id: KR6r0103_X_025-mulu-11, level: '2'}
-  - {type: 其他, offset: 3557, content: 陶潛居士謁慧遠大師, id: KR6r0103_X_025-mulu-12, level: '2'}
-  - {type: 其他, offset: 3700, content: 遺民居士劉程之示生淨土, id: KR6r0103_X_025-mulu-13, level: '2'}
-  - {type: 其他, offset: 4639, content: 慧持法師入寂, id: KR6r0103_X_025-mulu-14, level: '2'}
-  - {type: 其他, offset: 4746, content: 鳩摩羅什法師示寂, id: KR6r0103_X_025-mulu-15, level: '2'}
-  - {type: 其他, offset: 5075, content: 慧永法師往生淨土, id: KR6r0103_X_025-mulu-16, level: '2'}
-  - {type: 其他, offset: 5202, content: 慧遠法師示生淨土, id: KR6r0103_X_025-mulu-17, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 晉哀帝興寧二年～宋文帝景平元年, id: KR6r0103_X_025-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 116, content: 支遁法師隱居剡山, id: KR6r0103_X_025-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 341, content: 道安法師至長安, id: KR6r0103_X_025-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 500, content: 慧遠法師住廬山, id: KR6r0103_X_025-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 846, content: 二十六祖不如蜜多傳法般若多羅, id: KR6r0103_X_025-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1459, content: 道安法師入寂, id: KR6r0103_X_025-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1661, content: 慧遠法師結蓮社, id: KR6r0103_X_025-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2265, content: 鳩摩羅什法師至長安, id: KR6r0103_X_025-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2714, content: 慧遠法師著法性等論, id: KR6r0103_X_025-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2980, content: 天竺佛䭾䟦陀至關中, id: KR6r0103_X_025-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3307, content: 天竺佛陀耶舍至關中, id: KR6r0103_X_025-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3557, content: 陶潛居士謁慧遠大師, id: KR6r0103_X_025-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3700, content: 遺民居士劉程之示生淨土, id: KR6r0103_X_025-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4639, content: 慧持法師入寂, id: KR6r0103_X_025-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4746, content: 鳩摩羅什法師示寂, id: KR6r0103_X_025-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5075, content: 慧永法師往生淨土, id: KR6r0103_X_025-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5202, content: 慧遠法師示生淨土, id: KR6r0103_X_025-mulu-17, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 5605, content: 佛祖綱目卷第二十五, id: KR6r0103_X_025-juan-end, juan_n: '025', jhead: 佛祖綱目卷第二十五}
 metadata:
   title: 佛祖綱目
@@ -34,4 +34,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:39342402210e290b2ccbfaf4504fb810c3a4f322f6ebfc0928ead35f53c27095
+hash: sha256:a9f958a882b7d8dd7de539120023bb64b2c11df04c1a2bce74f864419e0efb02

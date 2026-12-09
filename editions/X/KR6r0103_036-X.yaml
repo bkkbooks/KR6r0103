@@ -8,67 +8,67 @@ body:
   hash: sha256:0b02192373c14cf9d70ff879d4c9245db4055ad6ae178266c884bcebea2c07d7
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第三十六雨字號, id: KR6r0103_X_036-juan-start, juan_n: '036', jhead: 佛祖綱目卷第三十六雨字號}
-  - {type: 其他, offset: 0, content: 宋仁宗天聖二年～元豐六年, id: KR6r0103_X_036-mulu-1, level: '1'}
-  - {type: 其他, offset: 78, content: 楚圓謁洪諲禪師, id: KR6r0103_X_036-mulu-2, level: '2'}
-  - {type: 其他, offset: 459, content: 汾州善昭禪師示寂, id: KR6r0103_X_036-mulu-3, level: '2'}
-  - {type: 其他, offset: 674, content: 楚圓禪師開法道吾, id: KR6r0103_X_036-mulu-4, level: '2'}
-  - {type: 其他, offset: 1090, content: 慧覺禪師住瑯琊, id: KR6r0103_X_036-mulu-5, level: '2'}
-  - {type: 其他, offset: 1500, content: 義懷禪師開法鐵佛, id: KR6r0103_X_036-mulu-6, level: '2'}
-  - {type: 其他, offset: 1903, content: 大陽警玄禪師入寂, id: KR6r0103_X_036-mulu-7, level: '2'}
-  - {type: 其他, offset: 2396, content: 守芝禪師開法翠巖, id: KR6r0103_X_036-mulu-8, level: '2'}
-  - {type: 其他, offset: 3399, content: 守芝禪師傳法文悅, id: KR6r0103_X_036-mulu-9, level: '2'}
-  - {type: 其他, offset: 3825, content: 法智知禮法師入寂, id: KR6r0103_X_036-mulu-10, level: '2'}
-  - {type: 其他, offset: 3897, content: 自寶謁曉聰禪師, id: KR6r0103_X_036-mulu-11, level: '2'}
-  - {type: 其他, offset: 4086, content: 子璿參慧覺禪師, id: KR6r0103_X_036-mulu-12, level: '2'}
-  - {type: 其他, offset: 4978, content: 楚圓禪師住石霜, id: KR6r0103_X_036-mulu-13, level: '2'}
-  - {type: 其他, offset: 5244, content: 楚圓禪師傳法方會, id: KR6r0103_X_036-mulu-14, level: '2'}
-  - {type: 其他, offset: 5966, content: 谷泉禪師住保真, id: KR6r0103_X_036-mulu-15, level: '2'}
-  - {type: 其他, offset: 6169, content: 五祖師戒禪師入寂, id: KR6r0103_X_036-mulu-16, level: '2'}
-  - {type: 其他, offset: 6262, content: 楚圓禪師住福嚴, id: KR6r0103_X_036-mulu-17, level: '2'}
-  - {type: 其他, offset: 7023, content: 楚圓禪師至京師, id: KR6r0103_X_036-mulu-18, level: '2'}
-  - {type: 其他, offset: 7884, content: 慈明楚圓禪師示寂, id: KR6r0103_X_036-mulu-19, level: '2'}
-  - {type: 其他, offset: 8811, content: 思廣禪師傳法承皓, id: KR6r0103_X_036-mulu-20, level: '2'}
-  - {type: 其他, offset: 8880, content: 慧南禪師開法同安, id: KR6r0103_X_036-mulu-21, level: '2'}
-  - {type: 其他, offset: 9039, content: 薦福承古禪師入寂, id: KR6r0103_X_036-mulu-22, level: '2'}
-  - {type: 其他, offset: 9108, content: 方會禪師開法雲蓋, id: KR6r0103_X_036-mulu-23, level: '2'}
-  - {type: 其他, offset: 9673, content: 義懷禪師傳法法秀, id: KR6r0103_X_036-mulu-24, level: '2'}
-  - {type: 其他, offset: 10061, content: 惟正禪師入寂, id: KR6r0103_X_036-mulu-25, level: '2'}
-  - {type: 其他, offset: 11055, content: 楊岐方會禪師入寂, id: KR6r0103_X_036-mulu-26, level: '2'}
-  - {type: 其他, offset: 11206, content: 懷璉禪師開法淨因, id: KR6r0103_X_036-mulu-27, level: '2'}
-  - {type: 其他, offset: 11648, content: 慧南禪師得游戲三昧, id: KR6r0103_X_036-mulu-28, level: '2'}
-  - {type: 其他, offset: 12471, content: 守端禪師開法江州承天寺, id: KR6r0103_X_036-mulu-29, level: '2'}
-  - {type: 其他, offset: 12500, content: 雪竇重顯禪師入寂, id: KR6r0103_X_036-mulu-30, level: '2'}
-  - {type: 其他, offset: 13056, content: 守端禪師住圓通, id: KR6r0103_X_036-mulu-31, level: '2'}
-  - {type: 其他, offset: 13439, content: 慧南禪師住積翠, id: KR6r0103_X_036-mulu-32, level: '2'}
-  - {type: 其他, offset: 13824, content: 守端禪師開法白雲, id: KR6r0103_X_036-mulu-33, level: '2'}
-  - {type: 其他, offset: 14723, content: 慧南禪師傳法行偉, id: KR6r0103_X_036-mulu-34, level: '2'}
-  - {type: 其他, offset: 15619, content: 洪英謁可真禪師, id: KR6r0103_X_036-mulu-35, level: '2'}
-  - {type: 其他, offset: 15704, content: 慶閑參慧南禪師, id: KR6r0103_X_036-mulu-36, level: '2'}
-  - {type: 其他, offset: 16189, content: 達觀曇頴禪師入寂, id: KR6r0103_X_036-mulu-37, level: '2'}
-  - {type: 其他, offset: 16743, content: 契嵩禪師進傳法正宗記, id: KR6r0103_X_036-mulu-38, level: '2'}
-  - {type: 其他, offset: 18371, content: 宋仁宗賜傳法正宗記等書入藏, id: KR6r0103_X_036-mulu-39, level: '2'}
-  - {type: 其他, offset: 19840, content: 元淨法師住天竺, id: KR6r0103_X_036-mulu-40, level: '2'}
-  - {type: 其他, offset: 20060, content: 法遠禪師退居會聖巖, id: KR6r0103_X_036-mulu-41, level: '2'}
-  - {type: 其他, offset: 20904, content: 守端禪師傳法法演, id: KR6r0103_X_036-mulu-42, level: '2'}
-  - {type: 其他, offset: 21605, content: 惟勝禪師住黃檗, id: KR6r0103_X_036-mulu-43, level: '2'}
-  - {type: 其他, offset: 22408, content: 慧南禪師住黃龍, id: KR6r0103_X_036-mulu-44, level: '2'}
-  - {type: 其他, offset: 22946, content: 夏倚居士參祖心禪師, id: KR6r0103_X_036-mulu-45, level: '2'}
-  - {type: 其他, offset: 23273, content: 德普參慧南禪師, id: KR6r0103_X_036-mulu-46, level: '2'}
-  - {type: 其他, offset: 23660, content: 黃龍慧南禪師示寂, id: KR6r0103_X_036-mulu-47, level: '2'}
-  - {type: 其他, offset: 24173, content: 承皓禪師分座谷隱, id: KR6r0103_X_036-mulu-48, level: '2'}
-  - {type: 其他, offset: 24379, content: 居訥禪師入寂, id: KR6r0103_X_036-mulu-49, level: '2'}
-  - {type: 其他, offset: 25092, content: 白雲守端禪師示寂, id: KR6r0103_X_036-mulu-50, level: '2'}
-  - {type: 其他, offset: 25130, content: 克文禪師開法聖壽, id: KR6r0103_X_036-mulu-51, level: '2'}
-  - {type: 其他, offset: 25917, content: 明教契嵩禪師入寂, id: KR6r0103_X_036-mulu-52, level: '2'}
-  - {type: 其他, offset: 26073, content: 海月慧辯法師入寂, id: KR6r0103_X_036-mulu-53, level: '2'}
-  - {type: 其他, offset: 26694, content: 淨端禪師住湖州西余, id: KR6r0103_X_036-mulu-54, level: '2'}
-  - {type: 其他, offset: 27098, content: 僧印禪師入寂, id: KR6r0103_X_036-mulu-55, level: '2'}
-  - {type: 其他, offset: 27170, content: 吳恂居士參祖心禪師, id: KR6r0103_X_036-mulu-56, level: '2'}
-  - {type: 其他, offset: 28255, content: 承皓禪師開法大陽, id: KR6r0103_X_036-mulu-57, level: '2'}
-  - {type: 其他, offset: 28700, content: 承皓禪師住玉泉, id: KR6r0103_X_036-mulu-58, level: '2'}
-  - {type: 其他, offset: 30269, content: 慶閑禪師入寂, id: KR6r0103_X_036-mulu-59, level: '2'}
-  - {type: 其他, offset: 31114, content: 宗本禪師住穹窿福臻, id: KR6r0103_X_036-mulu-60, level: '2'}
-  - {type: 其他, offset: 31882, content: 投子義青禪師入寂, id: KR6r0103_X_036-mulu-61, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 宋仁宗天聖二年～元豐六年, id: KR6r0103_X_036-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 78, content: 楚圓謁洪諲禪師, id: KR6r0103_X_036-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 459, content: 汾州善昭禪師示寂, id: KR6r0103_X_036-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 674, content: 楚圓禪師開法道吾, id: KR6r0103_X_036-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1090, content: 慧覺禪師住瑯琊, id: KR6r0103_X_036-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1500, content: 義懷禪師開法鐵佛, id: KR6r0103_X_036-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1903, content: 大陽警玄禪師入寂, id: KR6r0103_X_036-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2396, content: 守芝禪師開法翠巖, id: KR6r0103_X_036-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3399, content: 守芝禪師傳法文悅, id: KR6r0103_X_036-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3825, content: 法智知禮法師入寂, id: KR6r0103_X_036-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3897, content: 自寶謁曉聰禪師, id: KR6r0103_X_036-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4086, content: 子璿參慧覺禪師, id: KR6r0103_X_036-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4978, content: 楚圓禪師住石霜, id: KR6r0103_X_036-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5244, content: 楚圓禪師傳法方會, id: KR6r0103_X_036-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5966, content: 谷泉禪師住保真, id: KR6r0103_X_036-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6169, content: 五祖師戒禪師入寂, id: KR6r0103_X_036-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6262, content: 楚圓禪師住福嚴, id: KR6r0103_X_036-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7023, content: 楚圓禪師至京師, id: KR6r0103_X_036-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7884, content: 慈明楚圓禪師示寂, id: KR6r0103_X_036-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8811, content: 思廣禪師傳法承皓, id: KR6r0103_X_036-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8880, content: 慧南禪師開法同安, id: KR6r0103_X_036-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9039, content: 薦福承古禪師入寂, id: KR6r0103_X_036-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9108, content: 方會禪師開法雲蓋, id: KR6r0103_X_036-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9673, content: 義懷禪師傳法法秀, id: KR6r0103_X_036-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10061, content: 惟正禪師入寂, id: KR6r0103_X_036-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11055, content: 楊岐方會禪師入寂, id: KR6r0103_X_036-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11206, content: 懷璉禪師開法淨因, id: KR6r0103_X_036-mulu-27, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11648, content: 慧南禪師得游戲三昧, id: KR6r0103_X_036-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12471, content: 守端禪師開法江州承天寺, id: KR6r0103_X_036-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12500, content: 雪竇重顯禪師入寂, id: KR6r0103_X_036-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13056, content: 守端禪師住圓通, id: KR6r0103_X_036-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13439, content: 慧南禪師住積翠, id: KR6r0103_X_036-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13824, content: 守端禪師開法白雲, id: KR6r0103_X_036-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 14723, content: 慧南禪師傳法行偉, id: KR6r0103_X_036-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15619, content: 洪英謁可真禪師, id: KR6r0103_X_036-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 15704, content: 慶閑參慧南禪師, id: KR6r0103_X_036-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16189, content: 達觀曇頴禪師入寂, id: KR6r0103_X_036-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 16743, content: 契嵩禪師進傳法正宗記, id: KR6r0103_X_036-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18371, content: 宋仁宗賜傳法正宗記等書入藏, id: KR6r0103_X_036-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 19840, content: 元淨法師住天竺, id: KR6r0103_X_036-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 20060, content: 法遠禪師退居會聖巖, id: KR6r0103_X_036-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 20904, content: 守端禪師傳法法演, id: KR6r0103_X_036-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 21605, content: 惟勝禪師住黃檗, id: KR6r0103_X_036-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 22408, content: 慧南禪師住黃龍, id: KR6r0103_X_036-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 22946, content: 夏倚居士參祖心禪師, id: KR6r0103_X_036-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 23273, content: 德普參慧南禪師, id: KR6r0103_X_036-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 23660, content: 黃龍慧南禪師示寂, id: KR6r0103_X_036-mulu-47, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 24173, content: 承皓禪師分座谷隱, id: KR6r0103_X_036-mulu-48, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 24379, content: 居訥禪師入寂, id: KR6r0103_X_036-mulu-49, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 25092, content: 白雲守端禪師示寂, id: KR6r0103_X_036-mulu-50, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 25130, content: 克文禪師開法聖壽, id: KR6r0103_X_036-mulu-51, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 25917, content: 明教契嵩禪師入寂, id: KR6r0103_X_036-mulu-52, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 26073, content: 海月慧辯法師入寂, id: KR6r0103_X_036-mulu-53, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 26694, content: 淨端禪師住湖州西余, id: KR6r0103_X_036-mulu-54, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 27098, content: 僧印禪師入寂, id: KR6r0103_X_036-mulu-55, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 27170, content: 吳恂居士參祖心禪師, id: KR6r0103_X_036-mulu-56, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 28255, content: 承皓禪師開法大陽, id: KR6r0103_X_036-mulu-57, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 28700, content: 承皓禪師住玉泉, id: KR6r0103_X_036-mulu-58, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 30269, content: 慶閑禪師入寂, id: KR6r0103_X_036-mulu-59, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 31114, content: 宗本禪師住穹窿福臻, id: KR6r0103_X_036-mulu-60, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 31882, content: 投子義青禪師入寂, id: KR6r0103_X_036-mulu-61, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 32140, content: 佛祖綱目卷第三十六, id: KR6r0103_X_036-juan-end, juan_n: '036', jhead: 佛祖綱目卷第三十六}
 metadata:
   title: 佛祖綱目
@@ -78,4 +78,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:b7ea3b0cc5a16dca124a5615cc554e22aab688586a3b8dbe968d2cb517171282
+hash: sha256:ecea3b62b2ae03c5c109f4f83dedc87ffb39b62ed071cd5aec57ce5e60170218

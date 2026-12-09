@@ -8,28 +8,28 @@ body:
   hash: sha256:5b57127ea55a75bfcdb68dded94274c0fe08d8f15c01533615d22aa4623c8b7f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第二十九律字號, id: KR6r0103_X_029-juan-start, juan_n: 029, jhead: 佛祖綱目卷第二十九律字號}
-  - {type: 其他, offset: 0, content: 隋文帝仁壽四年～唐高宗龍朔三年, id: KR6r0103_X_029-mulu-1, level: '1'}
-  - {type: 其他, offset: 102, content: 三祖僧璨隱居羅浮山, id: KR6r0103_X_029-mulu-2, level: '2'}
-  - {type: 其他, offset: 799, content: 三祖僧璨示寂, id: KR6r0103_X_029-mulu-3, level: '2'}
-  - {type: 其他, offset: 940, content: 四祖道信開法破頭山, id: KR6r0103_X_029-mulu-4, level: '2'}
-  - {type: 其他, offset: 1030, content: 道綽法師往生淨土, id: KR6r0103_X_029-mulu-5, level: '2'}
-  - {type: 其他, offset: 1458, content: 四祖道信傳法法融, id: KR6r0103_X_029-mulu-6, level: '2'}
-  - {type: 其他, offset: 2345, content: 灌頂法師往生淨土, id: KR6r0103_X_029-mulu-7, level: '2'}
-  - {type: 其他, offset: 2909, content: 六祖惠能示生, id: KR6r0103_X_029-mulu-8, level: '2'}
-  - {type: 其他, offset: 3015, content: 法順大師示寂, id: KR6r0103_X_029-mulu-9, level: '2'}
-  - {type: 其他, offset: 3377, content: 法融禪師傳法智巖, id: KR6r0103_X_029-mulu-10, level: '2'}
-  - {type: 其他, offset: 3646, content: 四祖道信傳法弘忍, id: KR6r0103_X_029-mulu-11, level: '2'}
-  - {type: 其他, offset: 3830, content: 玄奘法師譯經, id: KR6r0103_X_029-mulu-12, level: '2'}
-  - {type: 其他, offset: 4388, content: 善導大師演說淨土法門, id: KR6r0103_X_029-mulu-13, level: '2'}
-  - {type: 其他, offset: 4688, content: 道宣律師還終南山, id: KR6r0103_X_029-mulu-14, level: '2'}
-  - {type: 其他, offset: 4814, content: 四祖道信示寂, id: KR6r0103_X_029-mulu-15, level: '2'}
-  - {type: 其他, offset: 4911, content: 法融禪師講大般若經, id: KR6r0103_X_029-mulu-16, level: '2'}
-  - {type: 其他, offset: 6189, content: 慧寬大師示寂, id: KR6r0103_X_029-mulu-17, level: '2'}
-  - {type: 其他, offset: 6555, content: 窺基法師參譯經論, id: KR6r0103_X_029-mulu-18, level: '2'}
-  - {type: 其他, offset: 6778, content: 牛頭山法融禪師入寂, id: KR6r0103_X_029-mulu-19, level: '2'}
-  - {type: 其他, offset: 6887, content: 千歲寶掌和尚入寂, id: KR6r0103_X_029-mulu-20, level: '2'}
-  - {type: 其他, offset: 7101, content: 五祖弘忍傳法惠能, id: KR6r0103_X_029-mulu-21, level: '2'}
-  - {type: 其他, offset: 8120, content: 善導大師示生淨土, id: KR6r0103_X_029-mulu-22, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 隋文帝仁壽四年～唐高宗龍朔三年, id: KR6r0103_X_029-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 102, content: 三祖僧璨隱居羅浮山, id: KR6r0103_X_029-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 799, content: 三祖僧璨示寂, id: KR6r0103_X_029-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 940, content: 四祖道信開法破頭山, id: KR6r0103_X_029-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1030, content: 道綽法師往生淨土, id: KR6r0103_X_029-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1458, content: 四祖道信傳法法融, id: KR6r0103_X_029-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2345, content: 灌頂法師往生淨土, id: KR6r0103_X_029-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2909, content: 六祖惠能示生, id: KR6r0103_X_029-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3015, content: 法順大師示寂, id: KR6r0103_X_029-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3377, content: 法融禪師傳法智巖, id: KR6r0103_X_029-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3646, content: 四祖道信傳法弘忍, id: KR6r0103_X_029-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3830, content: 玄奘法師譯經, id: KR6r0103_X_029-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4388, content: 善導大師演說淨土法門, id: KR6r0103_X_029-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4688, content: 道宣律師還終南山, id: KR6r0103_X_029-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4814, content: 四祖道信示寂, id: KR6r0103_X_029-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4911, content: 法融禪師講大般若經, id: KR6r0103_X_029-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6189, content: 慧寬大師示寂, id: KR6r0103_X_029-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6555, content: 窺基法師參譯經論, id: KR6r0103_X_029-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6778, content: 牛頭山法融禪師入寂, id: KR6r0103_X_029-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6887, content: 千歲寶掌和尚入寂, id: KR6r0103_X_029-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7101, content: 五祖弘忍傳法惠能, id: KR6r0103_X_029-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8120, content: 善導大師示生淨土, id: KR6r0103_X_029-mulu-22, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 8285, content: 佛祖綱目卷第二十九, id: KR6r0103_X_029-juan-end, juan_n: 029, jhead: 佛祖綱目卷第二十九}
 metadata:
   title: 佛祖綱目
@@ -39,4 +39,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:99cd3d3415177f38eedbec0c926a8ce16ee6a3144833bfac6211cb67b5965d1a
+hash: sha256:b7483803782f6a80536e24fd3a6c73d5cfdc21baa344bbdd2fb5480e23b7dd6c

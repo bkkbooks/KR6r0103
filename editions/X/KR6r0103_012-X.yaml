@@ -8,8 +8,8 @@ body:
   hash: sha256:34ff76d149a29c511c185ed232b0835a8ff2104bf077fb4ad7e01bed66777df0
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十二昃字號, id: KR6r0103_X_012-juan-start, juan_n: '012', jhead: 佛祖綱目卷第十二昃字號}
-  - {type: 其他, offset: 0, content: 周威烈王九年～周顯王十一年, id: KR6r0103_X_012-mulu-1, level: '1'}
-  - {type: 其他, offset: 36, content: 十一祖富那夜奢傳法馬鳴, id: KR6r0103_X_012-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周威烈王九年～周顯王十一年, id: KR6r0103_X_012-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 36, content: 十一祖富那夜奢傳法馬鳴, id: KR6r0103_X_012-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 540, content: 佛祖綱目卷第十二, id: KR6r0103_X_012-juan-end, juan_n: '012', jhead: 佛祖綱目卷第十二}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:db0bb1d0c9f93cc3fa1daf678751c00182065133905c9678a7e28f9e2bf9444c
+hash: sha256:897eee44ab5999c614536fb33a7d83323fd42c06b5bdf344e83bd233c6b910b1

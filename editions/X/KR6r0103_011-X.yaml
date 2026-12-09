@@ -8,8 +8,8 @@ body:
   hash: sha256:b8ccca52107814fcf2c83dbd5674556c059959ca738d252d8ca5d411f8243eaf
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 佛祖綱目卷第十一盈字號, id: KR6r0103_X_011-juan-start, juan_n: '011', jhead: 佛祖綱目卷第十一盈字號}
-  - {type: 其他, offset: 0, content: 周敬王四十三年～周威烈王八年, id: KR6r0103_X_011-mulu-1, level: '1'}
-  - {type: 其他, offset: 45, content: 十祖脇尊者傳法富那夜奢, id: KR6r0103_X_011-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 周敬王四十三年～周威烈王八年, id: KR6r0103_X_011-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 45, content: 十祖脇尊者傳法富那夜奢, id: KR6r0103_X_011-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 737, content: 佛祖綱目卷第十一, id: KR6r0103_X_011-juan-end, juan_n: '011', jhead: 佛祖綱目卷第十一}
 metadata:
   title: 佛祖綱目
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X85/X85n1594.xml
     old_id: X85n1594
-hash: sha256:7b325e29783a77c532889c76ce18d00eb1431ac06cb80523a658baa8ed025ff5
+hash: sha256:f14a88e3e9fab654e0a00920409cd2eeee7d7756c29a5799ea91924882a44b4e
